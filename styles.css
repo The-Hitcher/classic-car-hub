@@ -1,0 +1,962 @@
+/* ──────────────────────────────────────────────────────────────────
+   Classic Car Hub — dark green theme
+   Mobile-first. Modern CSS: clamp, color-mix, text-wrap, layered
+   gradients, frosted-glass, multi-layer shadows, motion-respecting.
+   ────────────────────────────────────────────────────────────────── */
+
+:root,
+:root[data-theme="dark"] {
+  /* Brand greens — theme-independent */
+  --brg: #004225;
+  --brg-deep: #00170c;
+  --brg-mid: #003a1f;
+  --brg-light: #1a5c3f;
+
+  /* Accents (British leather) — theme-independent */
+  --gold: #d4a93f;
+  --gold-bright: #ecc366;
+
+  /* Surfaces — dark theme */
+  --bg: #051914;
+  --surface: #0e2a1f;
+  --surface-elev: #143828;
+
+  /* Text — dark theme */
+  --ink: #f5efde;
+  --ink-bright: #fff8e6;
+  --muted: rgba(245, 239, 222, 0.62);
+  --line: rgba(245, 239, 222, 0.10);
+
+  /* Links — dark theme */
+  --link: var(--gold);
+  --link-hover: var(--gold-bright);
+
+  /* Shadows — dark theme */
+  --shadow-1: 0 1px 0 0 rgba(0, 0, 0, 0.40);
+  --shadow-2: 0 12px 36px -12px rgba(0, 0, 0, 0.70);
+
+  --gap: 1rem;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --content-max: 720px;
+}
+
+:root[data-theme="light"] {
+  /* Surfaces — light theme */
+  --bg: #f7f3ea;
+  --surface: #ffffff;
+  --surface-elev: #f1ebd8;
+
+  /* Text — light theme */
+  --ink: #1a1f1c;
+  --ink-bright: #002616;
+  --muted: rgba(26, 31, 28, 0.58);
+  --line: rgba(26, 31, 28, 0.13);
+
+  /* Links — light theme: brand green for contrast on cream */
+  --link: #003a1f;
+  --link-hover: #1a5c3f;
+
+  /* Shadows — light theme */
+  --shadow-1: 0 1px 0 0 rgba(26, 31, 28, 0.06);
+  --shadow-2: 0 12px 36px -12px rgba(26, 31, 28, 0.18);
+}
+
+* { box-sizing: border-box; }
+
+/* Make the HTML `hidden` attribute robust against any later `display:` rule
+   (e.g. `.map-empty { display: flex }` would otherwise override it). */
+[hidden] { display: none !important; }
+
+html { scroll-behavior: smooth; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--bg);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  /* Top inset is handled by .topbar (which is sticky). */
+  padding:
+    0
+    env(safe-area-inset-right)
+    env(safe-area-inset-bottom)
+    env(safe-area-inset-left);
+}
+
+main, footer {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--gap);
+}
+
+/* ── Top bar: theme toggle + language switcher ────────────────── */
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  background: color-mix(in oklab, var(--bg) 88%, transparent);
+  backdrop-filter: saturate(160%) blur(14px);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+  border-bottom: 1px solid color-mix(in oklab, var(--line) 60%, transparent);
+  padding-top: env(safe-area-inset-top, 0);
+}
+
+.topbar__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0.5rem 1rem 0.45rem;
+}
+
+.theme-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: var(--shadow-1);
+}
+
+.theme-switcher button {
+  background: transparent;
+  border: 0;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  line-height: 1;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.theme-switcher button:hover {
+  color: var(--ink);
+}
+
+.theme-switcher button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.theme-switcher button[aria-pressed="true"] {
+  background: var(--surface-elev);
+  color: var(--ink-bright);
+  box-shadow: var(--shadow-1);
+}
+
+.theme-switcher__icon {
+  width: 14px;
+  height: 14px;
+}
+
+.lang-switcher {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.lang-switcher button {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 0.35rem 0.5rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.lang-switcher button:hover {
+  border-color: var(--line);
+  background: var(--surface);
+}
+
+.lang-switcher button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.lang-switcher button[aria-pressed="true"] {
+  border-color: var(--gold);
+  background: var(--surface-elev);
+}
+
+/* ── Hero ─────────────────────────────────────────────────────── */
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(260px, 48vh, 480px);
+  padding: clamp(2rem, 7vw, 4rem) clamp(1rem, 4vw, 2rem) clamp(1.5rem, 5vw, 3rem);
+  color: #fff8e6; /* hero stays dark in both themes */
+  border-radius: 0 0 clamp(16px, 4vw, 28px) clamp(16px, 4vw, 28px);
+  box-shadow: 0 14px 44px -18px rgba(0, 0, 0, 0.65);
+}
+
+.hero__photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  display: block;
+}
+
+.hero__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+  filter: contrast(1.05) brightness(0.92) saturate(0.85);
+}
+
+/* Dark green gradient over the photo + warm radial highlight */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 82% 18%, color-mix(in oklab, var(--gold) 30%, transparent) 0%, transparent 50%),
+    linear-gradient(180deg,
+      color-mix(in oklab, var(--brg-deep) 55%, transparent) 0%,
+      color-mix(in oklab, var(--brg-deep) 80%, transparent) 60%,
+      var(--brg-deep) 100%);
+}
+
+/* Subtle film grain on top of everything */
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.45;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='matrix' values='0 0 0 0 1   0 0 0 0 1   0 0 0 0 1   0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+.hero__inner {
+  position: relative;
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.hero__title {
+  font-size: clamp(1.85rem, 5vw + 0.5rem, 3rem);
+  line-height: 1.08;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  color: #fff8e6;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.hero__subtitle {
+  font-size: clamp(1rem, 0.6vw + 0.9rem, 1.18rem);
+  margin: 0;
+  color: rgba(255, 248, 230, 0.82);
+  text-wrap: pretty;
+  max-width: 44ch;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* ── Hero — light theme variant ───────────────────────────────── */
+
+[data-theme="light"] .hero {
+  color: var(--brg-deep);
+}
+
+[data-theme="light"] .hero__title {
+  color: var(--brg-deep);
+  text-shadow: 0 1px 2px rgba(255, 248, 230, 0.65);
+}
+
+[data-theme="light"] .hero__subtitle {
+  color: rgba(0, 38, 22, 0.78);
+  text-shadow: 0 1px 2px rgba(255, 248, 230, 0.6);
+}
+
+/* Same E-Type photo, brightened/desaturated to a vintage cream wash */
+[data-theme="light"] .hero__photo img {
+  filter: contrast(0.78) brightness(1.45) saturate(0.35);
+}
+
+/* Cream gradient instead of dark-green; gold radial highlight stays */
+[data-theme="light"] .hero::before {
+  background:
+    radial-gradient(ellipse at 82% 18%, color-mix(in oklab, var(--gold) 38%, transparent) 0%, transparent 55%),
+    linear-gradient(180deg,
+      rgba(247, 243, 234, 0.50) 0%,
+      rgba(247, 243, 234, 0.82) 60%,
+      rgba(247, 243, 234, 0.96) 100%);
+}
+
+/* Switch grain to dark-tinted so it remains visible on cream */
+[data-theme="light"] .hero::after {
+  opacity: 0.4;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='matrix' values='0 0 0 0 0   0 0 0 0 0   0 0 0 0 0   0 0 0 0.07 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+}
+
+/* ── Captions ─────────────────────────────────────────────────── */
+
+.caption {
+  color: color-mix(in oklab, var(--ink-bright) 70%, transparent);
+  font-size: 0.85rem;
+}
+
+main .caption,
+footer .caption {
+  color: var(--muted);
+}
+
+/* ── Headings ─────────────────────────────────────────────────── */
+
+h2 {
+  font-size: clamp(1.2rem, 1vw + 1.05rem, 1.5rem);
+  margin: 1.75rem 0 0.6rem;
+  color: var(--ink-bright);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+h3 {
+  font-size: 1.05rem;
+  margin: 1.25rem 0 0.5rem;
+  color: var(--ink-bright);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+/* ── Install hint ────────────────────────────────────────────── */
+
+.ios-install-hint {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  margin: 1.25rem 0;
+  box-shadow: var(--shadow-1);
+}
+
+.ios-install-hint strong { color: var(--gold-bright); }
+
+/* ── Sticky controls bar ─────────────────────────────────────── */
+
+.controls {
+  position: sticky;
+  top: calc(env(safe-area-inset-top, 0px) + 52px);
+  z-index: 1050;
+  background: color-mix(in oklab, var(--bg) 90%, transparent);
+  backdrop-filter: saturate(160%) blur(14px);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+  border-bottom: 1px solid color-mix(in oklab, var(--line) 70%, transparent);
+}
+
+.controls__inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0.55rem 1rem 0.65rem;
+}
+
+.controls__form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-areas: none;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.controls__form label {
+  display: block;
+  margin: 0;
+  position: relative;
+}
+
+.controls__form label > span {
+  /* Hide label text visually but keep it for screen readers */
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.controls__form select {
+  width: 100%;
+  min-height: 40px;
+  padding: 0.45rem 1.9rem 0.45rem 0.7rem;
+  font-size: 0.92rem;
+  background-position:
+    calc(100% - 14px) calc(50% + 2px),
+    calc(100% - 8px) calc(50% + 2px);
+}
+
+.controls .section-nav {
+  margin: 0.55rem 0 0;
+  gap: 0.35rem;
+}
+
+.controls .section-nav a {
+  padding: 0.32rem 0.7rem;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 380px) {
+  .controls__form select { font-size: 0.88rem; padding-left: 0.55rem; padding-right: 1.6rem; }
+}
+
+/* ── Form ────────────────────────────────────────────────────── */
+
+form {
+  display: grid;
+  gap: var(--gap);
+  margin: 1.25rem 0 1rem;
+}
+
+label {
+  display: grid;
+  gap: 0.4rem;
+  font-weight: 600;
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+select {
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.85rem 2.75rem 0.85rem 1rem;
+  min-height: 48px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--ink) 50%),
+    linear-gradient(-45deg, transparent 50%, var(--ink) 50%);
+  background-position:
+    calc(100% - 18px) calc(50% + 2px),
+    calc(100% - 12px) calc(50% + 2px);
+  background-size: 6px 6px;
+  background-repeat: no-repeat;
+  box-shadow: var(--shadow-1);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+
+select:hover {
+  border-color: color-mix(in oklab, var(--gold) 55%, var(--line));
+  background-color: var(--surface-elev);
+}
+
+select:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-color: var(--gold);
+}
+
+select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Note: the previous desktop grid-area layout for the picker form is gone now
+   that the form lives inside .controls__form with a 3-column compact layout. */
+
+/* ── Scope summary + section nav ─────────────────────────────── */
+
+.scope-summary {
+  margin: 1rem 0 0.5rem;
+  padding: 0.7rem 1rem;
+  background: color-mix(in oklab, var(--surface) 60%, transparent);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.scope-summary__title {
+  font-weight: 700;
+  color: var(--ink-bright);
+  margin-right: 0.4rem;
+}
+
+.scope-summary__sep {
+  color: var(--muted);
+  margin: 0 0.4rem;
+}
+
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.section-nav a {
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--surface);
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.section-nav a:hover {
+  border-color: var(--gold);
+  background: var(--surface-elev);
+  color: var(--ink-bright);
+}
+
+.section-nav a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.section-nav__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.4em;
+  height: 1.4em;
+  padding: 0 0.3em;
+  margin-left: 0.45em;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--gold) 22%, transparent);
+  border: 1px solid color-mix(in oklab, var(--gold) 35%, transparent);
+  color: var(--ink);
+  font-size: 0.75em;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.section-nav__a--empty .section-nav__count {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.section-nav__a--empty {
+  opacity: 0.7;
+}
+
+/* Anchor jumps from the section nav land below the combined sticky chrome
+   (topbar + controls). env() handles the iPhone PWA notch automatically. */
+section[aria-labelledby] {
+  scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 170px);
+}
+
+/* ── Empty state ─────────────────────────────────────────────── */
+
+.empty-state {
+  color: var(--muted);
+  margin: 1.25rem 0;
+  text-wrap: pretty;
+}
+
+.empty-state > p {
+  margin: 0;
+  font-style: italic;
+}
+
+.quick-picks {
+  margin-top: 1.25rem;
+}
+
+.quick-picks__label {
+  margin: 0 0 0.5rem;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.quick-picks__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.quick-pick {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.55rem 1rem;
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+  box-shadow: var(--shadow-1);
+}
+
+.quick-pick:hover {
+  border-color: var(--gold);
+  background: var(--surface-elev);
+  color: var(--ink-bright);
+}
+
+.quick-pick:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .quick-pick:active { transform: scale(0.98); }
+}
+
+/* ── Resource cards ──────────────────────────────────────────── */
+
+.resources {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.resources li {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.125rem;
+  box-shadow: var(--shadow-1);
+  transition: transform 0.18s cubic-bezier(.2,.7,.2,1),
+              box-shadow 0.18s ease,
+              border-color 0.18s ease,
+              background-color 0.18s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .resources li:hover {
+    transform: translateY(-2px);
+    background: var(--surface-elev);
+    box-shadow: var(--shadow-1), var(--shadow-2);
+    border-color: color-mix(in oklab, var(--gold) 35%, var(--line));
+  }
+}
+
+.resources a {
+  color: var(--link);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.resources a:hover,
+.resources a:focus-visible {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+}
+
+.resources a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* Discreet "opens in new tab" indicator on resource links */
+.resources a[target="_blank"]::after {
+  content: ' ↗';
+  display: inline-block;
+  margin-left: 0.15em;
+  font-size: 0.85em;
+  font-weight: 400;
+  opacity: 0.55;
+}
+
+.resources p {
+  margin: 0.4rem 0 0;
+  color: var(--ink);
+  font-size: 0.95rem;
+  text-wrap: pretty;
+}
+
+.resources--compact li { padding: 0.7rem 0.95rem; }
+.resources--compact p {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* ── Knowledge base ───────────────────────────────────────── */
+
+.kb-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.kb-chip {
+  display: inline-block;
+  padding: 0.18rem 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: color-mix(in oklab, var(--surface) 60%, transparent);
+}
+
+.kb-chip--video {
+  border-color: color-mix(in oklab, var(--gold) 50%, transparent);
+  color: var(--gold-bright);
+  background: color-mix(in oklab, var(--gold) 10%, transparent);
+}
+
+.kb-chip--guide,
+.kb-chip--manual {
+  border-color: color-mix(in oklab, var(--brg-light) 60%, transparent);
+  color: color-mix(in oklab, var(--brg-light) 30%, var(--cream-warm));
+  background: color-mix(in oklab, var(--brg-light) 18%, transparent);
+}
+
+.kb-source {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+/* ── Parts finder form ────────────────────────────────────── */
+
+.parts-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1rem;
+}
+
+.parts-form input[type="search"] {
+  font: inherit;
+  font-size: 1rem;
+  padding: 0.85rem 1rem;
+  min-height: 48px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-1);
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.parts-form input[type="search"]::placeholder {
+  color: var(--muted);
+}
+
+.parts-form input[type="search"]:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-color: var(--gold);
+}
+
+.parts-form button {
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.85rem 1.25rem;
+  min-height: 48px;
+  border-radius: var(--radius);
+  border: 1px solid var(--gold);
+  background: color-mix(in oklab, var(--gold) 18%, transparent);
+  color: var(--ink-bright);
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.parts-form button:hover {
+  background: color-mix(in oklab, var(--gold) 32%, transparent);
+}
+
+.parts-form button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .parts-form button:active { transform: scale(0.98); }
+}
+
+/* ── Map ──────────────────────────────────────────────────── */
+
+.map-wrap {
+  position: relative;
+  margin: 0.75rem 0 1rem;
+}
+
+.map {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  min-height: 280px;
+  max-height: 480px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow-1);
+}
+
+.map-empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+  border-radius: var(--radius);
+  background: color-mix(in oklab, var(--surface) 78%, transparent);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  color: var(--muted);
+  font-style: italic;
+  font-size: 0.95rem;
+  pointer-events: none;
+  z-index: 400; /* above tiles, below Leaflet popups (~700) */
+}
+
+/* Subtly tone OSM tiles to fit the dark-green theme.
+   In light theme tiles look natural — remove the filter. */
+.leaflet-tile-pane {
+  filter: brightness(0.86) contrast(1.05) saturate(0.85);
+}
+[data-theme="light"] .leaflet-tile-pane {
+  filter: none;
+}
+
+.garage-marker {
+  background: transparent;
+  border: 0;
+}
+.garage-marker__pin {
+  display: block;
+  width: 22px;
+  height: 22px;
+  background: var(--gold);
+  border: 2px solid var(--brg-deep);
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.55);
+}
+
+.leaflet-popup-content-wrapper {
+  background: var(--surface-elev);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-2);
+}
+.leaflet-popup-content {
+  margin: 12px 14px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.leaflet-popup-tip {
+  background: var(--surface-elev);
+  border: 1px solid var(--line);
+}
+.leaflet-popup-content a {
+  color: var(--link);
+  font-weight: 600;
+  text-decoration: none;
+}
+.leaflet-popup-content a:hover { text-decoration: underline; }
+.garage-popup__addr { margin: 0.4rem 0 0; }
+.garage-popup__notes { margin: 0.4rem 0 0; color: var(--muted); font-size: 0.88rem; }
+.leaflet-popup-close-button { color: var(--muted) !important; }
+
+.leaflet-control-attribution {
+  background: color-mix(in oklab, var(--surface) 92%, transparent) !important;
+  color: var(--ink) !important;
+  font-size: 0.7rem !important;
+}
+.leaflet-control-attribution a {
+  color: var(--link) !important;
+}
+.leaflet-control-zoom a {
+  background: var(--surface) !important;
+  color: var(--ink) !important;
+  border-color: var(--line) !important;
+}
+.leaflet-control-zoom a:hover {
+  background: var(--surface-elev) !important;
+}
+
+/* ── Section reveal ─────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: no-preference) {
+  section[aria-labelledby]:not([hidden]) {
+    animation: section-fade-in 0.4s cubic-bezier(.2,.7,.2,1);
+  }
+}
+
+@keyframes section-fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Footer ──────────────────────────────────────────────────── */
+
+footer {
+  margin-top: 3rem;
+  padding-bottom: 3rem;
+  border-top: 1px solid var(--line);
+}
+
+footer #disclaimer {
+  font-size: 0.9rem;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.photo-credit {
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+.photo-credit a {
+  color: var(--link);
+  text-decoration: none;
+}
+.photo-credit a:hover { text-decoration: underline; }
+
+/* ── Larger viewport tweaks ──────────────────────────────────── */
+
+@media (min-width: 720px) {
+  body { font-size: 18px; }
+}

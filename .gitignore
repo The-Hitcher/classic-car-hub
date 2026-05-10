@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Claude Code project state
+.claude/
+
+# Editor cruft
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (in case anyone uses tooling here)
+__pycache__/
+*.pyc
+
+# OS / temp
+Thumbs.db
+.cache/

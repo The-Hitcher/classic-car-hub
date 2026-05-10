@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Classic Car Hub</title>
+  <meta name="description" content="Find owners' clubs, parts suppliers, garages, and listings for classic cars.">
+  <meta name="theme-color" content="#004225">
+
+  <!-- PWA: web app manifest + iOS install support -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="CCH">
+
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar__inner">
+      <div class="theme-switcher" id="theme-switcher" role="group" aria-label="Theme">
+        <button type="button" data-theme-set="light" aria-pressed="false">
+          <svg class="theme-switcher__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" fill="currentColor"/>
+            <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+          </svg>
+          <span data-i18n="themeLight">Light</span>
+        </button>
+        <button type="button" data-theme-set="dark" aria-pressed="true">
+          <svg class="theme-switcher__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="currentColor"/>
+          </svg>
+          <span data-i18n="themeDark">Dark</span>
+        </button>
+      </div>
+      <nav class="lang-switcher" id="lang-switcher" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true" title="English">🇬🇧</button>
+        <button type="button" data-lang="fr" aria-pressed="false" title="Français">🇫🇷</button>
+        <button type="button" data-lang="de" aria-pressed="false" title="Deutsch">🇩🇪</button>
+      </nav>
+    </div>
+  </div>
+
+  <header class="hero">
+    <picture class="hero__photo" aria-hidden="true">
+      <source media="(max-width: 720px)" srcset="hero-mobile.jpg">
+      <img src="hero.jpg" alt="" fetchpriority="high">
+    </picture>
+    <div class="hero__inner">
+      <h1 class="hero__title">Classic Car Hub</h1>
+      <p class="hero__subtitle" data-i18n="subtitle">Owners' clubs, parts suppliers, and live listings — curated for British classic car enthusiasts.</p>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="controls__inner">
+      <form id="picker" class="controls__form" aria-label="Choose your classic car">
+        <label for="country" class="form__country">
+          <span data-i18n="countryLabel">Country</span>
+          <select id="country" required></select>
+        </label>
+
+        <label for="marque" class="form__marque">
+          <span data-i18n="marqueLabel">Marque</span>
+          <select id="marque" required></select>
+        </label>
+
+        <label for="model" class="form__model">
+          <span data-i18n="modelLabel">Model</span>
+          <select id="model" disabled></select>
+        </label>
+      </form>
+
+      <nav id="section-nav" class="section-nav" hidden aria-label="Jump to section"></nav>
+    </div>
+  </div>
+
+  <main>
+    <p class="ios-install-hint" hidden data-i18n-html="iosInstallHint">
+      On iPhone or iPad, tap <strong>Share</strong> → <strong>Add to Home Screen</strong> to install.
+    </p>
+
+    <div id="empty-state" class="empty-state">
+      <p data-i18n="emptyState">Pick a marque to see clubs and suppliers for your car.</p>
+      <div class="quick-picks">
+        <p class="quick-picks__label" data-i18n="quickPicksLabel">Or jump straight in:</p>
+        <div class="quick-picks__row" id="quick-picks-row"></div>
+      </div>
+    </div>
+
+    <p id="scope-summary" class="scope-summary" hidden></p>
+
+    <section id="clubs-section" hidden aria-labelledby="clubs-heading">
+      <h2 id="clubs-heading" data-i18n="clubsHeading">Owners' clubs and online communities</h2>
+      <ul id="clubs" class="resources"></ul>
+    </section>
+
+    <section id="knowledgebase-section" hidden aria-labelledby="knowledgebase-heading">
+      <h2 id="knowledgebase-heading" data-i18n="knowledgebaseHeading">Knowledge base</h2>
+      <p class="caption" data-i18n="knowledgebaseCaption">Servicing guides, restoration articles, and videos curated for the selected marque.</p>
+      <ul id="knowledgebase" class="resources"></ul>
+    </section>
+
+    <section id="suppliers-section" hidden aria-labelledby="suppliers-heading">
+      <h2 id="suppliers-heading" data-i18n="suppliersHeading">Parts and service suppliers</h2>
+      <form id="parts-form" class="parts-form" role="search">
+        <input type="search" id="parts-query" name="parts-query" autocomplete="off" spellcheck="false" data-i18n-placeholder="partsPlaceholder">
+        <button type="submit" data-i18n="partsSearchButton">Search</button>
+      </form>
+      <p class="caption" data-i18n="partsCaption">Type a part name to search across these suppliers, or browse the full list below.</p>
+      <ul id="suppliers" class="resources"></ul>
+    </section>
+
+    <section id="garages-section" hidden aria-labelledby="garages-heading">
+      <h2 id="garages-heading" data-i18n="garagesHeading">Workshops</h2>
+      <p class="caption" data-i18n="garagesCaption">Specialist garages and restoration shops for the selected marque.</p>
+      <div class="map-wrap">
+        <div id="map" class="map" role="region" aria-label="Workshops map"></div>
+        <div id="map-empty" class="map-empty" hidden data-i18n="mapEmptyOverlay">No workshops listed for this selection</div>
+      </div>
+      <ul id="garages-list" class="resources resources--compact"></ul>
+    </section>
+
+    <section id="marketplaces-section" hidden aria-labelledby="marketplaces-heading">
+      <h2 id="marketplaces-heading" data-i18n="marketplacesHeading">See examples for sale</h2>
+      <p class="caption" data-i18n="marketplacesCaption">Each link opens a fresh search on the marketplace in a new tab. We don't host any listings here.</p>
+      <ul id="marketplaces" class="resources resources--compact"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <h2 data-i18n="footerAboutHeading">About this list</h2>
+    <p id="disclaimer"></p>
+    <p class="caption"><span data-i18n="lastUpdatedLabel">Last updated</span>: <span id="last-updated"></span></p>
+
+    <h3 data-i18n="moreResourcesHeading">More resources</h3>
+    <ul id="umbrella" class="resources resources--compact"></ul>
+
+    <p class="caption photo-credit">
+      Hero photo by <a href="https://unsplash.com/photos/a-black-and-white-photo-of-a-classic-car-SW1MH9jr97U" target="_blank" rel="noopener noreferrer">Raymond Morland</a> on <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Unsplash</a>.
+    </p>
+  </footer>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

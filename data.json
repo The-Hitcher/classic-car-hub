@@ -1,0 +1,4421 @@
+{
+  "lastUpdated": "2026-05-10",
+  "defaultLanguage": "en",
+  "translations": {
+    "en": {
+      "subtitle": "Owners' clubs, parts suppliers, and live listings for classic car enthusiasts.",
+      "iosInstallHint": "On iPhone or iPad, tap <strong>Share</strong> → <strong>Add to Home Screen</strong> to install.",
+      "countryLabel": "Country",
+      "marqueLabel": "Marque",
+      "modelLabel": "Model",
+      "chooseMarque": "Choose a marque…",
+      "anyModel": "Any model",
+      "emptyState": "Pick a marque to see clubs and suppliers for your car.",
+      "clubsHeading": "Owners' clubs and online communities",
+      "suppliersHeading": "Parts and service suppliers",
+      "marketplacesHeading": "See examples for sale",
+      "marketplacesCaption": "Each link opens a fresh search on the marketplace in a new tab. We don't host any listings here.",
+      "footerAboutHeading": "About this list",
+      "lastUpdatedLabel": "Last updated",
+      "moreResourcesHeading": "More resources",
+      "emptyResources": "No entries match this selection yet.",
+      "emptyUmbrella": "No additional resources for this country yet.",
+      "errorLoading": "Sorry — could not load the data. Please refresh.",
+      "classifiedsSuffix": "classifieds",
+      "classifiedsNote": "Browse the club's own classifieds — usually fewer listings, often curated by enthusiasts.",
+      "searchOnMarketplace": "Search \"{term}\" on {site}",
+      "languageSwitcherLabel": "Language",
+      "disclaimer": "Starter dataset compiled by Claude as a launch point. URLs and descriptions are best-effort and must be verified before publishing. Some marque/country combinations have fewer entries because their local enthusiast communities are smaller.",
+      "country.uk": "United Kingdom",
+      "country.us": "United States",
+      "country.fr": "France",
+      "country.de": "Germany",
+      "garagesHeading": "Workshops",
+      "garagesCaption": "Specialist garages and restoration shops for the selected marque. Pins are positioned by town — please verify exact addresses on the linked websites.",
+      "emptyGarages": "No specialist garages listed for this selection yet.",
+      "partsCaption": "Type a part name to search across these suppliers, or browse the full list below.",
+      "partsPlaceholder": "e.g. carburettor, brake disc, weatherstrip",
+      "partsSearchButton": "Search",
+      "knowledgebaseHeading": "Knowledge base",
+      "knowledgebaseCaption": "Servicing guides, restoration articles, and videos curated for the selected marque. Click through to read or watch on the original site.",
+      "typeArticle": "Article",
+      "typeVideo": "Video",
+      "typeGuide": "Guide",
+      "typeManual": "Manual",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "themeSwitcherLabel": "Theme",
+      "originBritish": "British classics",
+      "originAmerican": "American classics",
+      "originGerman": "German classics",
+      "scopeClubs": "clubs",
+      "scopeSuppliers": "suppliers",
+      "scopeWorkshops": "workshops",
+      "scopeArticles": "articles",
+      "scopeMarketplaces": "search targets",
+      "navClubs": "Clubs",
+      "navKnowledgebase": "Knowledge",
+      "navSuppliers": "Suppliers",
+      "navWorkshops": "Workshops",
+      "navMarketplaces": "For sale",
+      "sectionNavLabel": "Jump to section",
+      "quickPicksLabel": "Or jump straight in:",
+      "mapEmptyOverlay": "No workshops listed for this selection",
+      "recentPicksLabel": "Recent selections:"
+    },
+    "fr": {
+      "subtitle": "Clubs de propriétaires, fournisseurs de pièces et annonces pour les passionnés de voitures classiques.",
+      "iosInstallHint": "Sur iPhone ou iPad, touchez <strong>Partager</strong> → <strong>Sur l'écran d'accueil</strong> pour installer.",
+      "countryLabel": "Pays",
+      "marqueLabel": "Marque",
+      "modelLabel": "Modèle",
+      "chooseMarque": "Choisissez une marque…",
+      "anyModel": "Tous les modèles",
+      "emptyState": "Choisissez une marque pour voir les clubs et fournisseurs.",
+      "clubsHeading": "Clubs de propriétaires et communautés en ligne",
+      "suppliersHeading": "Pièces et services",
+      "marketplacesHeading": "Voir des exemples à vendre",
+      "marketplacesCaption": "Chaque lien ouvre une recherche sur la place de marché dans un nouvel onglet. Nous n'hébergeons aucune annonce.",
+      "footerAboutHeading": "À propos de cette liste",
+      "lastUpdatedLabel": "Dernière mise à jour",
+      "moreResourcesHeading": "Autres ressources",
+      "emptyResources": "Aucune entrée ne correspond à cette sélection.",
+      "emptyUmbrella": "Pas encore de ressources supplémentaires pour ce pays.",
+      "errorLoading": "Désolé — impossible de charger les données. Veuillez rafraîchir.",
+      "classifiedsSuffix": "petites annonces",
+      "classifiedsNote": "Parcourez les annonces du club — souvent moins nombreuses, mais sélectionnées par des passionnés.",
+      "searchOnMarketplace": "Rechercher « {term} » sur {site}",
+      "languageSwitcherLabel": "Langue",
+      "disclaimer": "Jeu de données initial compilé par Claude. Les URL et descriptions sont au meilleur de notre connaissance et doivent être vérifiées avant publication. Certaines combinaisons marque/pays comportent peu d'entrées car les communautés locales sont plus restreintes.",
+      "country.uk": "Royaume-Uni",
+      "country.us": "États-Unis",
+      "country.fr": "France",
+      "country.de": "Allemagne",
+      "garagesHeading": "Ateliers",
+      "garagesCaption": "Garages spécialisés et ateliers de restauration pour la marque sélectionnée. Les épingles indiquent la commune — vérifiez les adresses précises sur les sites liés.",
+      "emptyGarages": "Aucun atelier spécialisé répertorié pour cette sélection.",
+      "partsCaption": "Saisissez un nom de pièce pour chercher chez ces fournisseurs, ou parcourez la liste complète ci-dessous.",
+      "partsPlaceholder": "ex. carburateur, disque de frein, joint",
+      "partsSearchButton": "Rechercher",
+      "knowledgebaseHeading": "Base de connaissances",
+      "knowledgebaseCaption": "Guides d'entretien, articles de restauration et vidéos sélectionnés pour la marque choisie. Cliquez pour lire ou regarder sur le site d'origine.",
+      "typeArticle": "Article",
+      "typeVideo": "Vidéo",
+      "typeGuide": "Guide",
+      "typeManual": "Manuel",
+      "themeLight": "Clair",
+      "themeDark": "Sombre",
+      "themeSwitcherLabel": "Thème",
+      "originBritish": "Classiques britanniques",
+      "originAmerican": "Classiques américaines",
+      "originGerman": "Classiques allemandes",
+      "scopeClubs": "clubs",
+      "scopeSuppliers": "fournisseurs",
+      "scopeWorkshops": "ateliers",
+      "scopeArticles": "articles",
+      "scopeMarketplaces": "marchés",
+      "navClubs": "Clubs",
+      "navKnowledgebase": "Connaissances",
+      "navSuppliers": "Fournisseurs",
+      "navWorkshops": "Ateliers",
+      "navMarketplaces": "À vendre",
+      "sectionNavLabel": "Aller à une section",
+      "quickPicksLabel": "Ou commencez directement :",
+      "mapEmptyOverlay": "Aucun atelier pour cette sélection",
+      "recentPicksLabel": "Sélections récentes :"
+    },
+    "de": {
+      "subtitle": "Markenclubs, Teilelieferanten und aktuelle Inserate für Liebhaber klassischer Fahrzeuge.",
+      "iosInstallHint": "Auf iPhone oder iPad: <strong>Teilen</strong> → <strong>Zum Home-Bildschirm</strong> antippen, um zu installieren.",
+      "countryLabel": "Land",
+      "marqueLabel": "Marke",
+      "modelLabel": "Modell",
+      "chooseMarque": "Marke wählen…",
+      "anyModel": "Alle Modelle",
+      "emptyState": "Wähle eine Marke, um Clubs und Lieferanten zu sehen.",
+      "clubsHeading": "Eigentümer-Clubs und Online-Gemeinschaften",
+      "suppliersHeading": "Teile- und Servicelieferanten",
+      "marketplacesHeading": "Beispiele zum Verkauf",
+      "marketplacesCaption": "Jeder Link öffnet eine Suche auf dem Marktplatz in einem neuen Tab. Wir hosten hier keine Anzeigen.",
+      "footerAboutHeading": "Über diese Liste",
+      "lastUpdatedLabel": "Zuletzt aktualisiert",
+      "moreResourcesHeading": "Weitere Ressourcen",
+      "emptyResources": "Keine Einträge für diese Auswahl.",
+      "emptyUmbrella": "Bisher keine zusätzlichen Ressourcen für dieses Land.",
+      "errorLoading": "Leider konnten die Daten nicht geladen werden. Bitte aktualisieren.",
+      "classifiedsSuffix": "Anzeigen",
+      "classifiedsNote": "Stöbere in den Anzeigen des Clubs — meist weniger Einträge, aber von Enthusiasten kuratiert.",
+      "searchOnMarketplace": "„{term}\" bei {site} suchen",
+      "languageSwitcherLabel": "Sprache",
+      "disclaimer": "Vorlage-Datensatz von Claude als Ausgangspunkt erstellt. URLs und Beschreibungen sind nach bestem Wissen erstellt und müssen vor der Veröffentlichung geprüft werden. Manche Marke/Land-Kombinationen haben weniger Einträge, weil die lokalen Enthusiastengemeinschaften kleiner sind.",
+      "country.uk": "Vereinigtes Königreich",
+      "country.us": "Vereinigte Staaten",
+      "country.fr": "Frankreich",
+      "country.de": "Deutschland",
+      "garagesHeading": "Werkstätten",
+      "garagesCaption": "Fachwerkstätten und Restaurationsbetriebe für die gewählte Marke. Die Markierungen zeigen den Ort — genaue Adressen bitte auf den verlinkten Webseiten prüfen.",
+      "emptyGarages": "Bisher keine Fachwerkstätten für diese Auswahl gelistet.",
+      "partsCaption": "Gib einen Teilenamen ein, um bei diesen Lieferanten zu suchen, oder durchstöbere die vollständige Liste unten.",
+      "partsPlaceholder": "z. B. Vergaser, Bremsscheibe, Dichtung",
+      "partsSearchButton": "Suchen",
+      "knowledgebaseHeading": "Wissensdatenbank",
+      "knowledgebaseCaption": "Wartungsanleitungen, Restaurationsartikel und Videos für die gewählte Marke. Zum Lesen oder Ansehen auf der Originalseite klicken.",
+      "typeArticle": "Artikel",
+      "typeVideo": "Video",
+      "typeGuide": "Anleitung",
+      "typeManual": "Handbuch",
+      "themeLight": "Hell",
+      "themeDark": "Dunkel",
+      "themeSwitcherLabel": "Design",
+      "originBritish": "Britische Klassiker",
+      "originAmerican": "Amerikanische Klassiker",
+      "originGerman": "Deutsche Klassiker",
+      "scopeClubs": "Clubs",
+      "scopeSuppliers": "Lieferanten",
+      "scopeWorkshops": "Werkstätten",
+      "scopeArticles": "Artikel",
+      "scopeMarketplaces": "Marktplätze",
+      "navClubs": "Clubs",
+      "navKnowledgebase": "Wissen",
+      "navSuppliers": "Lieferanten",
+      "navWorkshops": "Werkstätten",
+      "navMarketplaces": "Zu verkaufen",
+      "sectionNavLabel": "Zu einem Abschnitt springen",
+      "quickPicksLabel": "Oder direkt loslegen:",
+      "mapEmptyOverlay": "Keine Werkstätten für diese Auswahl",
+      "recentPicksLabel": "Letzte Auswahl:"
+    }
+  },
+  "countries": [
+    {
+      "id": "uk",
+      "name": "United Kingdom",
+      "flag": "🇬🇧"
+    },
+    {
+      "id": "us",
+      "name": "United States",
+      "flag": "🇺🇸"
+    },
+    {
+      "id": "fr",
+      "name": "France",
+      "flag": "🇫🇷"
+    },
+    {
+      "id": "de",
+      "name": "Germany",
+      "flag": "🇩🇪"
+    }
+  ],
+  "marques": [
+    {
+      "id": "triumph",
+      "name": "Triumph",
+      "models": [
+        {
+          "id": "spitfire",
+          "name": "Spitfire",
+          "years": "1962-1980"
+        },
+        {
+          "id": "gt6",
+          "name": "GT6",
+          "years": "1966-1973"
+        },
+        {
+          "id": "tr2",
+          "name": "TR2",
+          "years": "1953-1955"
+        },
+        {
+          "id": "tr3",
+          "name": "TR3 / TR3A / TR3B",
+          "years": "1955-1962"
+        },
+        {
+          "id": "tr4",
+          "name": "TR4 / TR4A",
+          "years": "1961-1967"
+        },
+        {
+          "id": "tr5",
+          "name": "TR5 / TR250",
+          "years": "1967-1968"
+        },
+        {
+          "id": "tr6",
+          "name": "TR6",
+          "years": "1968-1976"
+        },
+        {
+          "id": "tr7",
+          "name": "TR7",
+          "years": "1975-1981"
+        },
+        {
+          "id": "tr8",
+          "name": "TR8",
+          "years": "1980-1982"
+        },
+        {
+          "id": "stag",
+          "name": "Stag",
+          "years": "1970-1977"
+        },
+        {
+          "id": "herald",
+          "name": "Herald",
+          "years": "1959-1971"
+        }
+      ],
+      "clubs": [
+        {
+          "country": "uk",
+          "name": "Triumph Sports Six Club (TSSC)",
+          "url": "https://www.tssc.org.uk",
+          "covers": [
+            "spitfire",
+            "gt6",
+            "herald"
+          ],
+          "notes": {
+            "en": "The largest UK club for small-chassis Triumphs. Strong technical advice forum, regional groups, monthly magazine.",
+            "fr": "Le plus grand club britannique pour les Triumph à petit châssis. Forum de conseil technique solide, groupes régionaux, magazine mensuel.",
+            "de": "Der größte britische Club für Triumph mit kleinem Chassis. Starkes Forum für technische Beratung, regionale Gruppen, Monatsmagazin."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Club Triumph",
+          "url": "https://www.clubtriumph.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "All-Triumph club known for the legendary 'Round Britain Reliability Run'. Active forum and events calendar.",
+            "fr": "Club généraliste Triumph connu pour le légendaire « Round Britain Reliability Run ». Forum actif et calendrier d'événements.",
+            "de": "Allgemeiner Triumph-Club, bekannt für den legendären „Round Britain Reliability Run\". Aktives Forum und Veranstaltungskalender."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "TR Register",
+          "url": "https://www.tr-register.co.uk",
+          "covers": [
+            "tr2",
+            "tr3",
+            "tr4",
+            "tr5",
+            "tr6",
+            "tr7",
+            "tr8"
+          ],
+          "notes": {
+            "en": "The dedicated TR sports car club. Very strong technical knowledge base for TR2 through TR8, with model registers.",
+            "fr": "Le club dédié aux TR de sport. Base de connaissances techniques très solide pour les TR2 à TR8, avec registres par modèle.",
+            "de": "Der dedizierte TR-Sportwagen-Club. Sehr starke Wissensbasis für TR2 bis TR8, mit Modellregistern."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "TR Drivers Club",
+          "url": "https://www.trdrivers.com",
+          "covers": [
+            "tr2",
+            "tr3",
+            "tr4",
+            "tr5",
+            "tr6",
+            "tr7",
+            "tr8"
+          ],
+          "notes": {
+            "en": "UK club covering all Triumph TR models. Strong events programme and member discounts.",
+            "fr": "Club britannique couvrant tous les modèles Triumph TR. Programme d'événements solide et réductions membres.",
+            "de": "Britischer Club für alle Triumph-TR-Modelle. Starkes Veranstaltungsprogramm und Mitgliederrabatte."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Stag Owners Club",
+          "url": "https://www.stag.org.uk",
+          "classifiedsUrl": "https://www.stag.org.uk/classifieds/",
+          "covers": [
+            "stag"
+          ],
+          "notes": {
+            "en": "Single-model UK club covering everything Stag-specific, including the V8 cooling-system know-how.",
+            "fr": "Club britannique monomodèle couvrant tout ce qui concerne la Stag, y compris le savoir-faire du circuit de refroidissement V8.",
+            "de": "Britischer Einzelmodell-Club, der alles rund um den Stag abdeckt, inklusive Know-how zum V8-Kühlsystem."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Vintage Triumph Register (VTR)",
+          "url": "https://www.vintagetriumphregister.org",
+          "classifiedsUrl": "https://www.vintagetriumphregister.org/marketplace/",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The principal US club for all classic Triumphs. National convention, magazine ('Vintage Triumph'), and chapter network.",
+            "fr": "Le club américain principal pour toutes les Triumph classiques. Convention nationale, magazine (« Vintage Triumph ») et réseau de sections.",
+            "de": "Der US-Hauptclub für alle klassischen Triumphs. Nationale Convention, Magazin („Vintage Triumph\") und Sektionen-Netzwerk."
+          }
+        },
+        {
+          "country": "us",
+          "name": "6-Pack",
+          "url": "https://www.6-pack.org",
+          "covers": [
+            "tr5",
+            "tr6"
+          ],
+          "notes": {
+            "en": "Dedicated US club for TR5/TR250 and TR6 owners. Magazine, registry, and active technical forum.",
+            "fr": "Club américain dédié aux propriétaires de TR5/TR250 et TR6. Magazine, registre et forum technique actif.",
+            "de": "US-Club speziell für TR5/TR250- und TR6-Besitzer. Magazin, Register und aktives Technik-Forum."
+          }
+        },
+        {
+          "country": "us",
+          "name": "TR8 Car Club of America",
+          "url": "https://www.tr8cca.org",
+          "covers": [
+            "tr7",
+            "tr8"
+          ],
+          "notes": {
+            "en": "US club focused on the wedge-shape TR7 and the V8 TR8. Member newsletter and parts swaps.",
+            "fr": "Club américain axé sur la TR7 cunéiforme et la TR8 V8. Bulletin pour membres et échanges de pièces.",
+            "de": "US-Club, fokussiert auf den keilförmigen TR7 und den V8-TR8. Mitglieder-Newsletter und Teiletausch."
+          }
+        },
+        {
+          "country": "fr",
+          "name": "Club Triumph France",
+          "url": "https://www.clubtriumphfrance.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The French Triumph club covering all classic Triumph models. Magazine and regional sections.",
+            "fr": "Le club Triumph français, couvrant tous les modèles Triumph classiques. Magazine et sections régionales.",
+            "de": "Der französische Triumph-Club, deckt alle klassischen Triumph-Modelle ab. Magazin und regionale Sektionen."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Triumph Sports Six Club Deutschland",
+          "url": "https://www.triumphclub.de",
+          "covers": [
+            "spitfire",
+            "gt6",
+            "herald"
+          ],
+          "notes": {
+            "en": "German club for small-chassis Triumphs. Technical advice and member events.",
+            "fr": "Club allemand pour les Triumph à petit châssis. Conseils techniques et événements pour les membres.",
+            "de": "Deutscher Club für Triumph mit kleinem Chassis. Technische Beratung und Mitgliederveranstaltungen."
+          }
+        },
+        {
+          "country": "de",
+          "name": "TR-IG (Triumph TR Interessengemeinschaft)",
+          "url": "https://www.tr-ig.de",
+          "covers": [
+            "tr2",
+            "tr3",
+            "tr4",
+            "tr5",
+            "tr6",
+            "tr7",
+            "tr8"
+          ],
+          "notes": {
+            "en": "German TR-specific community covering all TR models. Active forum and parts referrals.",
+            "fr": "Communauté allemande dédiée aux TR, couvrant tous les modèles. Forum actif et orientations vers les pièces.",
+            "de": "Deutsche TR-Community, deckt alle TR-Modelle ab. Aktives Forum und Teile-Empfehlungen."
+          }
+        }
+      ],
+      "suppliers": [
+        {
+          "country": "uk",
+          "name": "Rimmer Bros",
+          "url": "https://rimmerbros.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Lincoln-based. One of the largest catalogues for Triumph and Rover. Strong online ordering.",
+            "fr": "Basé à Lincoln. L'un des plus grands catalogues pour Triumph et Rover. Excellentes commandes en ligne.",
+            "de": "Sitz in Lincoln. Einer der größten Kataloge für Triumph und Rover. Starker Online-Versand."
+          },
+          "searchUrlTemplate": "https://rimmerbros.com/?s={query}"
+        },
+        {
+          "country": "uk",
+          "name": "Canley Classics",
+          "url": "https://www.canleyclassics.com",
+          "covers": [
+            "spitfire",
+            "gt6",
+            "herald",
+            "tr2",
+            "tr3",
+            "tr4",
+            "tr5",
+            "tr6"
+          ],
+          "notes": {
+            "en": "Long-established Triumph specialist offering parts, restoration, and bespoke fabrication.",
+            "fr": "Spécialiste Triumph de longue date proposant pièces, restauration et fabrication sur mesure.",
+            "de": "Lange etablierter Triumph-Spezialist mit Teilen, Restaurierung und Sonderanfertigungen."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Chris Witor",
+          "url": "https://www.chriswitor.com",
+          "covers": [
+            "spitfire",
+            "gt6"
+          ],
+          "notes": {
+            "en": "Spitfire and GT6 specialist with strong reputation among small-chassis Triumph owners.",
+            "fr": "Spécialiste Spitfire et GT6, avec solide réputation parmi les propriétaires de Triumph à petit châssis.",
+            "de": "Spitfire- und GT6-Spezialist mit gutem Ruf bei Besitzern der kleinen Triumph-Chassis."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Moss Europe",
+          "url": "https://www.moss-europe.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Pan-British-marque supplier. Useful when a part isn't in stock at marque specialists.",
+            "fr": "Fournisseur multimarques britanniques. Utile quand une pièce n'est pas en stock chez les spécialistes par marque.",
+            "de": "Pan-britischer Multi-Marken-Lieferant. Nützlich, wenn ein Teil bei Markenspezialisten nicht vorrätig ist."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Revington TR",
+          "url": "https://www.revingtontr.com",
+          "covers": [
+            "tr2",
+            "tr3",
+            "tr4",
+            "tr5",
+            "tr6",
+            "tr7",
+            "tr8"
+          ],
+          "notes": {
+            "en": "Somerset-based. Comprehensive TR specialist for parts, restoration, and competition preparation.",
+            "fr": "Basé dans le Somerset. Spécialiste TR complet pour pièces, restauration et préparation compétition.",
+            "de": "Sitz in Somerset. Umfassender TR-Spezialist für Teile, Restaurierung und Wettbewerbsvorbereitung."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Racetorations",
+          "url": "https://www.racetorations.co.uk",
+          "covers": [
+            "tr2",
+            "tr3",
+            "tr4",
+            "tr5",
+            "tr6"
+          ],
+          "notes": {
+            "en": "Lincolnshire-based TR specialist with a strong motorsport leaning.",
+            "fr": "Spécialiste TR basé dans le Lincolnshire, à forte orientation motorsport.",
+            "de": "TR-Spezialist in Lincolnshire mit starker Motorsport-Ausrichtung."
+          }
+        },
+        {
+          "country": "us",
+          "name": "The Roadster Factory (TRF)",
+          "url": "https://www.the-roadster-factory.com",
+          "covers": [
+            "spitfire",
+            "gt6",
+            "tr2",
+            "tr3",
+            "tr4",
+            "tr5",
+            "tr6",
+            "tr7",
+            "tr8"
+          ],
+          "notes": {
+            "en": "Pennsylvania-based. The largest US Triumph parts supplier with comprehensive coverage.",
+            "fr": "Basé en Pennsylvanie. Le plus grand fournisseur américain de pièces Triumph, avec une couverture complète.",
+            "de": "Sitz in Pennsylvania. Größter US-Triumph-Teilelieferant mit umfassender Abdeckung."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Moss Motors",
+          "url": "https://mossmotors.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Goleta, California. The largest US classic British car parts supplier. Vast catalogue.",
+            "fr": "Goleta, Californie. Le plus grand fournisseur américain de pièces pour classiques britanniques. Vaste catalogue.",
+            "de": "Goleta, Kalifornien. Der größte US-Lieferant für klassische britische Fahrzeugteile. Umfangreicher Katalog."
+          },
+          "searchUrlTemplate": "https://mossmotors.com/search?q={query}"
+        },
+        {
+          "country": "us",
+          "name": "Victoria British",
+          "url": "https://www.victoriabritish.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Kansas-based. Long-established US Triumph and MG specialist.",
+            "fr": "Basé au Kansas. Spécialiste américain de longue date des Triumph et MG.",
+            "de": "Sitz in Kansas. Lange etablierter US-Spezialist für Triumph und MG."
+          }
+        },
+        {
+          "country": "us",
+          "name": "British Parts Northwest",
+          "url": "https://www.bpnorthwest.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Oregon-based. Independent British classic car parts supplier with a strong customer service reputation.",
+            "fr": "Basé en Oregon. Fournisseur indépendant de pièces pour classiques britanniques avec un service client réputé.",
+            "de": "Sitz in Oregon. Unabhängiger Lieferant für klassische britische Fahrzeugteile mit ausgezeichnetem Kundenservice."
+          },
+          "searchUrlTemplate": "https://www.bpnorthwest.com/?s={query}"
+        },
+        {
+          "country": "fr",
+          "name": "Anglo Parts",
+          "url": "https://www.angloparts.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Pan-European British classic parts supplier (BE/NL/FR/DE/UK). Extensive catalogue, multilingual site.",
+            "fr": "Fournisseur paneuropéen de pièces pour classiques britanniques (BE/NL/FR/DE/UK). Vaste catalogue, site multilingue.",
+            "de": "Paneuropäischer Lieferant für klassische britische Teile (BE/NL/FR/DE/UK). Umfangreicher Katalog, mehrsprachige Seite."
+          },
+          "searchUrlTemplate": "https://www.angloparts.com/search?q={query}"
+        },
+        {
+          "country": "de",
+          "name": "Limora Oldtimer GmbH",
+          "url": "https://www.limora.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Aachen-based. Germany's largest classic-British-car parts specialist. Print catalogue and online shop.",
+            "fr": "Basé à Aix-la-Chapelle. Le plus grand spécialiste allemand de pièces pour classiques britanniques. Catalogue papier et boutique en ligne.",
+            "de": "Sitz in Aachen. Deutschlands größter Spezialist für Teile klassischer britischer Fahrzeuge. Printkatalog und Online-Shop."
+          },
+          "searchUrlTemplate": "https://www.limora.com/search?q={query}"
+        },
+        {
+          "country": "any",
+          "name": "RockAuto",
+          "url": "https://www.rockauto.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-based online parts retailer with broad classic-Triumph coverage. Ships internationally.",
+            "fr": "Détaillant de pièces en ligne basé aux États-Unis, avec une large couverture pour les Triumph classiques. Expédition internationale.",
+            "de": "Online-Teilehändler mit Sitz in den USA und breiter Abdeckung für klassische Triumphs. Versendet international."
+          }
+        }
+      ],
+      "garages": [
+        {
+          "country": "uk",
+          "name": "Canley Classics",
+          "address": "Bidford-on-Avon, Warwickshire, UK",
+          "lat": 52.165,
+          "lng": -1.853,
+          "url": "https://www.canleyclassics.com",
+          "covers": [
+            "spitfire",
+            "gt6",
+            "herald",
+            "tr2",
+            "tr3",
+            "tr4",
+            "tr5",
+            "tr6"
+          ],
+          "notes": {
+            "en": "Triumph specialist offering parts, restoration, and bespoke fabrication.",
+            "fr": "Spécialiste Triumph proposant pièces, restauration et fabrication sur mesure.",
+            "de": "Triumph-Spezialist für Teile, Restaurierung und Sonderanfertigungen."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Rimmer Bros",
+          "address": "Bridge Road, Lincoln, UK",
+          "lat": 53.234,
+          "lng": -0.541,
+          "url": "https://rimmerbros.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Lincoln HQ with workshop services in addition to the catalogue.",
+            "fr": "Siège à Lincoln avec services d'atelier en plus du catalogue.",
+            "de": "Hauptsitz in Lincoln mit Werkstatt-Service zusätzlich zum Katalog."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Revington TR",
+          "address": "North Curry, Somerset, UK",
+          "lat": 51.04,
+          "lng": -2.95,
+          "url": "https://www.revingtontr.com",
+          "covers": [
+            "tr2",
+            "tr3",
+            "tr4",
+            "tr5",
+            "tr6",
+            "tr7",
+            "tr8"
+          ],
+          "notes": {
+            "en": "Comprehensive TR specialist for parts, restoration, and competition prep.",
+            "fr": "Spécialiste TR complet pour pièces, restauration et préparation compétition.",
+            "de": "Umfassender TR-Spezialist für Teile, Restaurierung und Wettbewerbsvorbereitung."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Gloucester Heritage Auto Restoration and Services",
+          "address": "Gloucester GL4 6SB, UK",
+          "lat": 51.840952,
+          "lng": -2.24027,
+          "url": "https://www.google.com/maps/search/?api=1&query=Gloucester+Heritage+Auto+Restoration+and+Services+Gloucester",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Classic car restoration and service workshop in Gloucester.",
+            "fr": "Atelier de restauration et d'entretien de voitures classiques à Gloucester.",
+            "de": "Werkstatt für Restaurierung und Service klassischer Fahrzeuge in Gloucester."
+          }
+        },
+        {
+          "country": "us",
+          "name": "The Roadster Factory",
+          "address": "Armagh, Pennsylvania, USA",
+          "lat": 40.53,
+          "lng": -78.97,
+          "url": "https://www.the-roadster-factory.com",
+          "covers": [
+            "spitfire",
+            "gt6",
+            "tr2",
+            "tr3",
+            "tr4",
+            "tr5",
+            "tr6",
+            "tr7",
+            "tr8"
+          ],
+          "notes": {
+            "en": "The largest US Triumph parts and service supplier.",
+            "fr": "Le plus grand fournisseur américain de pièces et services Triumph.",
+            "de": "Der größte US-Lieferant für Triumph-Teile und -Service."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Moss Motors",
+          "address": "Goleta, California, USA",
+          "lat": 34.435,
+          "lng": -119.827,
+          "url": "https://mossmotors.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The largest US classic British car parts and service supplier.",
+            "fr": "Le plus grand fournisseur américain de pièces et services pour classiques britanniques.",
+            "de": "Der größte US-Lieferant für klassische britische Fahrzeugteile und -service."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Limora Oldtimer GmbH",
+          "address": "Aachen, Germany",
+          "lat": 50.78,
+          "lng": 6.08,
+          "url": "https://www.limora.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Germany's largest classic-British-car parts specialist.",
+            "fr": "Le plus grand spécialiste allemand de pièces pour classiques britanniques.",
+            "de": "Deutschlands größter Spezialist für Teile klassischer britischer Fahrzeuge."
+          }
+        }
+      ],
+      "articles": [
+        {
+          "type": "video",
+          "source": "Tyrrell's Classic Workshop",
+          "title": "Classic British car restoration videos (YouTube channel)",
+          "url": "https://www.youtube.com/@tyrrellsclassicworkshop",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Iain Tyrrell's workshop channel — high-quality classic car repair videos including regular Triumph content.",
+            "fr": "La chaîne de l'atelier d'Iain Tyrrell — vidéos de réparation de voitures classiques de haute qualité, dont du contenu Triumph régulier.",
+            "de": "Iain Tyrrells Werkstattkanal — hochwertige Reparaturvideos für Klassiker, regelmäßig auch Triumph-Inhalte."
+          }
+        },
+        {
+          "type": "article",
+          "source": "Hagerty Media",
+          "title": "Classic car how-to library",
+          "url": "https://www.hagerty.com/media/category/how-to/",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Searchable how-to archive — filter for Triumph topics. Mix of US- and UK-focused articles.",
+            "fr": "Archive d'aide-mémoires consultable — filtrer par sujets Triumph. Mélange d'articles axés US et UK.",
+            "de": "Durchsuchbares Anleitungsarchiv — nach Triumph-Themen filtern. Mischung aus US- und UK-fokussierten Artikeln."
+          }
+        },
+        {
+          "type": "guide",
+          "source": "TSSC",
+          "title": "Technical advice (small-chassis Triumphs)",
+          "url": "https://www.tssc.org.uk/community/technical-advice/",
+          "covers": [
+            "spitfire",
+            "gt6",
+            "herald"
+          ],
+          "notes": {
+            "en": "Club's technical advice section — engine, electrics, restoration know-how.",
+            "fr": "Section conseil technique du club — moteur, électricité, savoir-faire de restauration.",
+            "de": "Technische Beratung des Clubs — Motor, Elektrik, Restaurierungs-Know-how."
+          }
+        },
+        {
+          "type": "guide",
+          "source": "TR Register",
+          "title": "TR technical archive (TR2–TR8)",
+          "url": "https://www.tr-register.co.uk/technical/",
+          "covers": [
+            "tr2",
+            "tr3",
+            "tr4",
+            "tr5",
+            "tr6",
+            "tr7",
+            "tr8"
+          ],
+          "notes": {
+            "en": "TR-specific technical archive maintained by the dedicated UK club.",
+            "fr": "Archive technique dédiée TR, maintenue par le club britannique dédié.",
+            "de": "TR-spezifisches Technikarchiv, gepflegt vom dedizierten britischen Club."
+          }
+        },
+        {
+          "type": "guide",
+          "source": "Stag Owners Club",
+          "title": "Stag technical archive",
+          "url": "https://www.stag.org.uk/technical/",
+          "covers": [
+            "stag"
+          ],
+          "notes": {
+            "en": "Single-model technical library covering the V8 cooling system, drivetrain, and electrics.",
+            "fr": "Bibliothèque technique monomodèle couvrant le circuit de refroidissement V8, la transmission et l'électricité.",
+            "de": "Einzelmodell-Technikbibliothek zum V8-Kühlsystem, Antriebsstrang und Elektrik."
+          }
+        },
+        {
+          "type": "guide",
+          "source": "Vintage Triumph Register (VTR)",
+          "title": "VTR technical articles archive",
+          "url": "https://www.vintagetriumphregister.org/technical-articles/",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-side archive of articles on tuning, electrics, and bodywork — applies broadly across models.",
+            "fr": "Archives américaines d'articles sur le tuning, l'électricité et la carrosserie — s'appliquent largement à tous les modèles.",
+            "de": "US-Archiv von Artikeln zu Tuning, Elektrik und Karosserie — modellübergreifend einsetzbar."
+          }
+        },
+        {
+          "type": "guide",
+          "source": "6-Pack",
+          "title": "TR5/TR250/TR6 technical articles",
+          "url": "https://www.6-pack.org/articles/",
+          "covers": [
+            "tr5",
+            "tr6"
+          ],
+          "notes": {
+            "en": "US TR5/TR250 and TR6 community articles — engine, drivetrain, suspension.",
+            "fr": "Articles de la communauté américaine TR5/TR250 et TR6 — moteur, transmission, suspension.",
+            "de": "Artikel der US-TR5/TR250- und -TR6-Community — Motor, Antriebsstrang, Fahrwerk."
+          }
+        },
+        {
+          "type": "article",
+          "source": "Practical Classics",
+          "title": "Triumph features and buyer's guides",
+          "url": "https://www.practicalclassics.co.uk/?s=triumph",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "UK monthly magazine archive — Triumph buyer's guides, project-car features and how-tos.",
+            "fr": "Archives du magazine mensuel britannique — guides d'achat Triumph, articles sur des projets et tutoriels.",
+            "de": "Archiv des britischen Monatsmagazins — Triumph-Kaufberatungen, Projektartikel und Anleitungen."
+          }
+        }
+      ],
+      "origin": "british"
+    },
+    {
+      "id": "mg",
+      "name": "MG",
+      "models": [
+        {
+          "id": "mgb",
+          "name": "MGB / MGB GT",
+          "years": "1962-1980"
+        },
+        {
+          "id": "midget",
+          "name": "Midget",
+          "years": "1961-1979"
+        },
+        {
+          "id": "mga",
+          "name": "MGA",
+          "years": "1955-1962"
+        },
+        {
+          "id": "mgtf",
+          "name": "MG TF (classic)",
+          "years": "1953-1955"
+        }
+      ],
+      "clubs": [
+        {
+          "country": "uk",
+          "name": "MG Owners Club (MGOC)",
+          "url": "https://www.mgownersclub.co.uk",
+          "classifiedsUrl": "https://www.mgownersclub.co.uk/classifieds/",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Largest MG club in the world. Insurance scheme, magazine, and a substantial parts-supply arm.",
+            "fr": "Le plus grand club MG au monde. Programme d'assurance, magazine et important pôle de fourniture de pièces.",
+            "de": "Größter MG-Club der Welt. Versicherungsangebot, Magazin und beträchtlicher Teile-Versorgungsbereich."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "MG Car Club (MGCC)",
+          "url": "https://www.mgcc.co.uk",
+          "classifiedsUrl": "https://www.mgcc.co.uk/classifieds/",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The original MG club, founded 1930. Strong on competition heritage and pre-war cars.",
+            "fr": "Le club MG d'origine, fondé en 1930. Solide sur l'héritage de compétition et les modèles d'avant-guerre.",
+            "de": "Der ursprüngliche MG-Club, gegründet 1930. Stark bei Wettbewerbserbe und Vorkriegsfahrzeugen."
+          }
+        },
+        {
+          "country": "us",
+          "name": "North American MGB Register (NAMGBR)",
+          "url": "https://www.namgbr.org",
+          "covers": [
+            "mgb",
+            "midget"
+          ],
+          "notes": {
+            "en": "The principal US club for MGB and Midget owners. Annual convention, magazine 'MG Driver'.",
+            "fr": "Le club américain principal pour les propriétaires MGB et Midget. Convention annuelle, magazine « MG Driver ».",
+            "de": "Der US-Hauptclub für MGB- und Midget-Besitzer. Jährliche Convention, Magazin „MG Driver\"."
+          }
+        },
+        {
+          "country": "us",
+          "name": "North American MGA Register (NAMGAR)",
+          "url": "https://www.namgar.com",
+          "covers": [
+            "mga"
+          ],
+          "notes": {
+            "en": "Dedicated US club for MGA owners. Strong registry of cars and parts referrals.",
+            "fr": "Club américain dédié aux propriétaires de MGA. Registre solide et orientations vers les pièces.",
+            "de": "US-Club speziell für MGA-Besitzer. Starkes Fahrzeugregister und Teile-Empfehlungen."
+          }
+        },
+        {
+          "country": "us",
+          "name": "American MGB Association (AMGBA)",
+          "url": "https://www.mgclub.org",
+          "covers": [
+            "mgb",
+            "midget"
+          ],
+          "notes": {
+            "en": "Long-established US MGB and Midget club. Magazine 'The Octagon'.",
+            "fr": "Club américain MGB et Midget de longue date. Magazine « The Octagon ».",
+            "de": "Lange etablierter US-Club für MGB und Midget. Magazin „The Octagon\"."
+          }
+        },
+        {
+          "country": "fr",
+          "name": "MG Club de France",
+          "url": "https://www.mgclubdefrance.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The French MG club. Regional sections, regular events, and a quarterly magazine.",
+            "fr": "Le club MG français. Sections régionales, événements réguliers et magazine trimestriel.",
+            "de": "Der französische MG-Club. Regionale Sektionen, regelmäßige Veranstaltungen und Quartalsmagazin."
+          }
+        },
+        {
+          "country": "de",
+          "name": "MG Car Club Deutschland",
+          "url": "https://www.mgcarclub.de",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "German MG club. Active community for all MG classics, including pre-war cars.",
+            "fr": "Club MG allemand. Communauté active pour tous les MG classiques, y compris les modèles d'avant-guerre.",
+            "de": "Deutscher MG-Club. Aktive Community für alle klassischen MGs, einschließlich Vorkriegsfahrzeuge."
+          }
+        }
+      ],
+      "suppliers": [
+        {
+          "country": "uk",
+          "name": "Moss Europe",
+          "url": "https://www.moss-europe.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Effectively the default MG parts supplier in the UK. Excellent online catalogue.",
+            "fr": "De fait le fournisseur de pièces MG par défaut au Royaume-Uni. Excellent catalogue en ligne.",
+            "de": "Faktisch der Standard-MG-Teilelieferant in Großbritannien. Hervorragender Online-Katalog."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Brown & Gammons",
+          "url": "https://www.brown-gammons.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Hertfordshire-based MG specialist. Highly regarded for restoration work as well as parts.",
+            "fr": "Spécialiste MG basé dans le Hertfordshire. Très apprécié pour la restauration autant que pour les pièces.",
+            "de": "MG-Spezialist in Hertfordshire. Hoch angesehen für Restaurierungsarbeiten und Teile."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "MGOC Spares",
+          "url": "https://www.mgocspares.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The trading arm of the MG Owners Club. Members get discount.",
+            "fr": "La branche commerciale du MG Owners Club. Réduction pour les membres.",
+            "de": "Der Handelsarm des MG Owners Club. Rabatt für Mitglieder."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Moss Motors",
+          "url": "https://mossmotors.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "California-based. The default US MG parts source with comprehensive coverage.",
+            "fr": "Basé en Californie. La source américaine de référence pour les pièces MG, couverture complète.",
+            "de": "Sitz in Kalifornien. Standard-US-Quelle für MG-Teile mit umfassender Abdeckung."
+          },
+          "searchUrlTemplate": "https://mossmotors.com/search?q={query}"
+        },
+        {
+          "country": "us",
+          "name": "Victoria British",
+          "url": "https://www.victoriabritish.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Kansas-based. Long-established US MG and Triumph specialist.",
+            "fr": "Basé au Kansas. Spécialiste américain de longue date des MG et Triumph.",
+            "de": "Sitz in Kansas. Lange etablierter US-Spezialist für MG und Triumph."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Abingdon Spares",
+          "url": "https://www.abingdonspares.com",
+          "covers": [
+            "mga",
+            "mgtf"
+          ],
+          "notes": {
+            "en": "Vermont-based. The leading US specialist for pre-1962 MGs (T-series, MGA).",
+            "fr": "Basé dans le Vermont. Le spécialiste américain de référence pour les MG d'avant 1962 (T-series, MGA).",
+            "de": "Sitz in Vermont. Der führende US-Spezialist für MGs vor 1962 (T-series, MGA)."
+          }
+        },
+        {
+          "country": "fr",
+          "name": "Anglo Parts",
+          "url": "https://www.angloparts.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Pan-European British classic parts supplier with French ordering and shipping.",
+            "fr": "Fournisseur paneuropéen de pièces pour classiques britanniques, avec commande et livraison en français.",
+            "de": "Paneuropäischer Lieferant für klassische britische Teile mit französischer Bestellung und Versand."
+          },
+          "searchUrlTemplate": "https://www.angloparts.com/search?q={query}"
+        },
+        {
+          "country": "de",
+          "name": "Limora Oldtimer GmbH",
+          "url": "https://www.limora.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Aachen-based. Major German MG parts supplier as part of a wider British classic catalogue.",
+            "fr": "Basé à Aix-la-Chapelle. Important fournisseur allemand de pièces MG, dans un large catalogue de classiques britanniques.",
+            "de": "Sitz in Aachen. Bedeutender deutscher MG-Teilelieferant innerhalb eines umfassenden Klassiker-Sortiments."
+          },
+          "searchUrlTemplate": "https://www.limora.com/search?q={query}"
+        },
+        {
+          "country": "any",
+          "name": "RockAuto",
+          "url": "https://www.rockauto.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-based online parts retailer with classic-MG coverage (MGA, MGB, Midget). Ships internationally.",
+            "fr": "Détaillant de pièces en ligne basé aux États-Unis, couvre les MG classiques (MGA, MGB, Midget). Expédition internationale.",
+            "de": "Online-Teilehändler mit Sitz in den USA, deckt klassische MGs (MGA, MGB, Midget) ab. Versendet international."
+          }
+        }
+      ],
+      "garages": [
+        {
+          "country": "uk",
+          "name": "Brown & Gammons",
+          "address": "Baldock, Hertfordshire, UK",
+          "lat": 51.989,
+          "lng": -0.187,
+          "url": "https://www.brown-gammons.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "MG specialist for restoration, parts, and workshop services.",
+            "fr": "Spécialiste MG pour restauration, pièces et services d'atelier.",
+            "de": "MG-Spezialist für Restaurierung, Teile und Werkstattservice."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Moss Europe (London)",
+          "address": "Hampton Road West, Feltham, London, UK",
+          "lat": 51.444,
+          "lng": -0.404,
+          "url": "https://www.moss-europe.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "London branch of the pan-British MG and sports car parts supplier.",
+            "fr": "Antenne londonienne du fournisseur pan-britannique de pièces MG et de voitures de sport.",
+            "de": "Londoner Niederlassung des britischen MG- und Sportwagenteile-Lieferanten."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Moss Motors",
+          "address": "Goleta, California, USA",
+          "lat": 34.435,
+          "lng": -119.827,
+          "url": "https://mossmotors.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The default US MG parts and service supplier.",
+            "fr": "Le fournisseur américain de référence pour les pièces et services MG.",
+            "de": "Standard-US-Lieferant für MG-Teile und -Service."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Abingdon Spares",
+          "address": "Walpole, New Hampshire, USA",
+          "lat": 43.07,
+          "lng": -72.43,
+          "url": "https://www.abingdonspares.com",
+          "covers": [
+            "mga",
+            "mgtf"
+          ],
+          "notes": {
+            "en": "The leading US specialist for pre-1962 MGs.",
+            "fr": "Le spécialiste américain de référence pour les MG d'avant 1962.",
+            "de": "Der führende US-Spezialist für MGs vor 1962."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Limora Oldtimer GmbH",
+          "address": "Aachen, Germany",
+          "lat": 50.78,
+          "lng": 6.08,
+          "url": "https://www.limora.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Major German MG parts and service supplier.",
+            "fr": "Fournisseur allemand majeur de pièces et services MG.",
+            "de": "Bedeutender deutscher Lieferant für MG-Teile und -Service."
+          }
+        }
+      ],
+      "articles": [],
+      "origin": "british"
+    },
+    {
+      "id": "jaguar",
+      "name": "Jaguar",
+      "models": [
+        {
+          "id": "etype",
+          "name": "E-Type",
+          "years": "1961-1975"
+        },
+        {
+          "id": "xk",
+          "name": "XK120 / XK140 / XK150",
+          "years": "1948-1961"
+        },
+        {
+          "id": "mk2",
+          "name": "Mk2",
+          "years": "1959-1969"
+        },
+        {
+          "id": "xj6s1",
+          "name": "XJ6 Series 1",
+          "years": "1968-1973"
+        }
+      ],
+      "clubs": [
+        {
+          "country": "uk",
+          "name": "Jaguar Enthusiasts' Club (JEC)",
+          "url": "https://www.jec.org.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Largest UK Jaguar club. Magazine 'Jaguar Enthusiast', regional sections, technical helplines.",
+            "fr": "Le plus grand club Jaguar britannique. Magazine « Jaguar Enthusiast », sections régionales, lignes d'aide technique.",
+            "de": "Größter britischer Jaguar-Club. Magazin „Jaguar Enthusiast\", regionale Sektionen, technische Hotlines."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Jaguar Drivers' Club (JDC)",
+          "url": "https://www.jaguardriver.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The original Jaguar club, founded 1956. Quarterly magazine, model-specific registers.",
+            "fr": "Le club Jaguar d'origine, fondé en 1956. Magazine trimestriel, registres par modèle.",
+            "de": "Der ursprüngliche Jaguar-Club, gegründet 1956. Quartalsmagazin, modellspezifische Register."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Jaguar Clubs of North America (JCNA)",
+          "url": "https://www.jcna.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Federation of regional Jaguar clubs across the US and Canada. Concours circuit, magazine 'Jaguar Journal'.",
+            "fr": "Fédération des clubs Jaguar régionaux aux États-Unis et au Canada. Circuit Concours, magazine « Jaguar Journal ».",
+            "de": "Föderation regionaler Jaguar-Clubs in den USA und Kanada. Concours-Veranstaltungen, Magazin „Jaguar Journal\"."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Classic Jaguar Association",
+          "url": "https://www.classicjaguar.com/cja",
+          "covers": [
+            "etype",
+            "xk",
+            "mk2"
+          ],
+          "notes": {
+            "en": "US-focused on pre-1975 Jaguars. Restoration-focused community.",
+            "fr": "Axé États-Unis sur les Jaguars d'avant 1975. Communauté axée restauration.",
+            "de": "US-fokussiert auf Jaguars vor 1975. Restaurierungs-orientierte Community."
+          }
+        },
+        {
+          "country": "fr",
+          "name": "Jaguar Drivers Club de France",
+          "url": "https://www.jaguarclubdefrance.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The French Jaguar club. Regular meets, technical advice, and a quarterly magazine.",
+            "fr": "Le club Jaguar français. Rencontres régulières, conseils techniques et magazine trimestriel.",
+            "de": "Der französische Jaguar-Club. Regelmäßige Treffen, technische Beratung und Quartalsmagazin."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Jaguar Drivers' Club Deutschland",
+          "url": "https://www.jaguar-drivers-club.de",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "German Jaguar club. Strong on classic XK, E-Type and Mk2 with model registers.",
+            "fr": "Club Jaguar allemand. Solide sur les XK classiques, E-Type et Mk2 avec registres par modèle.",
+            "de": "Deutscher Jaguar-Club. Stark bei klassischen XK, E-Type und Mk2 mit Modellregistern."
+          }
+        }
+      ],
+      "suppliers": [
+        {
+          "country": "uk",
+          "name": "SNG Barratt",
+          "url": "https://www.sngbarratt.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The largest Jaguar parts supplier worldwide. Vast online catalogue, very fast UK shipping.",
+            "fr": "Le plus grand fournisseur de pièces Jaguar au monde. Vaste catalogue en ligne, livraison britannique très rapide.",
+            "de": "Der größte Jaguar-Teilelieferant weltweit. Umfangreicher Online-Katalog, sehr schneller UK-Versand."
+          },
+          "searchUrlTemplate": "https://www.sngbarratt.com/uk/search?q={query}"
+        },
+        {
+          "country": "uk",
+          "name": "David Manners Group",
+          "url": "https://www.davidmanners.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Halesowen-based. Stocks Jaguar, Daimler, Triumph, Mini and others under one roof.",
+            "fr": "Basé à Halesowen. Pièces Jaguar, Daimler, Triumph, Mini et autres sous un même toit.",
+            "de": "Sitz in Halesowen. Führt Jaguar, Daimler, Triumph, Mini und mehr unter einem Dach."
+          },
+          "searchUrlTemplate": "https://www.davidmanners.co.uk/?s={query}"
+        },
+        {
+          "country": "uk",
+          "name": "Martin Robey",
+          "url": "https://www.martinrobey.co.uk",
+          "covers": [
+            "etype",
+            "xk",
+            "mk2"
+          ],
+          "notes": {
+            "en": "Approved supplier of body panels and bulkheads, especially valued for E-Type restoration.",
+            "fr": "Fournisseur agréé de panneaux de carrosserie et cloisons, particulièrement apprécié pour la restauration de l'E-Type.",
+            "de": "Zugelassener Lieferant von Karosserieblechen und Spritzwänden, besonders geschätzt bei E-Type-Restaurationen."
+          }
+        },
+        {
+          "country": "us",
+          "name": "SNG Barratt USA",
+          "url": "https://www.sngbarratt.com/us",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The US arm of SNG Barratt. Same comprehensive catalogue with US-side warehousing.",
+            "fr": "L'antenne américaine de SNG Barratt. Même catalogue complet avec entrepôt aux États-Unis.",
+            "de": "Die US-Niederlassung von SNG Barratt. Derselbe umfassende Katalog mit Lagerhaltung in den USA."
+          },
+          "searchUrlTemplate": "https://www.sngbarratt.com/us/search?q={query}"
+        },
+        {
+          "country": "us",
+          "name": "XKs Unlimited",
+          "url": "https://www.xks.com",
+          "covers": [
+            "etype",
+            "xk",
+            "mk2"
+          ],
+          "notes": {
+            "en": "California-based. Long-established Jaguar specialist for the classic XK and E-Type era.",
+            "fr": "Basé en Californie. Spécialiste Jaguar de longue date pour l'ère XK et E-Type classique.",
+            "de": "Sitz in Kalifornien. Lange etablierter Jaguar-Spezialist für die klassische XK- und E-Type-Ära."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Welsh Enterprises",
+          "url": "https://www.welshent.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Ohio-based. Independent US Jaguar parts supplier with strong reputation.",
+            "fr": "Basé dans l'Ohio. Fournisseur indépendant américain de pièces Jaguar avec solide réputation.",
+            "de": "Sitz in Ohio. Unabhängiger US-Jaguar-Teilelieferant mit starkem Ruf."
+          }
+        },
+        {
+          "country": "fr",
+          "name": "SNG Barratt France",
+          "url": "https://www.sngbarratt.com/fr",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "French arm of SNG Barratt. French-language site with EU shipping.",
+            "fr": "Antenne française de SNG Barratt. Site en français avec livraison UE.",
+            "de": "Französische Niederlassung von SNG Barratt. Französischsprachige Seite mit EU-Versand."
+          },
+          "searchUrlTemplate": "https://www.sngbarratt.com/fr/search?q={query}"
+        },
+        {
+          "country": "de",
+          "name": "SNG Barratt Deutschland",
+          "url": "https://www.sngbarratt.com/de",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "German arm of SNG Barratt. German-language site with EU shipping.",
+            "fr": "Antenne allemande de SNG Barratt. Site en allemand avec livraison UE.",
+            "de": "Deutsche Niederlassung von SNG Barratt. Deutschsprachige Seite mit EU-Versand."
+          },
+          "searchUrlTemplate": "https://www.sngbarratt.com/de/search?q={query}"
+        },
+        {
+          "country": "any",
+          "name": "RockAuto",
+          "url": "https://www.rockauto.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-based online parts retailer with classic-Jaguar coverage including XK, E-Type, Mk2, XJ6. Ships internationally.",
+            "fr": "Détaillant de pièces en ligne basé aux États-Unis, couvre les Jaguar classiques (XK, E-Type, Mk2, XJ6). Expédition internationale.",
+            "de": "Online-Teilehändler mit Sitz in den USA, deckt klassische Jaguars ab (XK, E-Type, Mk2, XJ6). Versendet international."
+          }
+        }
+      ],
+      "garages": [
+        {
+          "country": "uk",
+          "name": "SNG Barratt",
+          "address": "Bridgnorth, Shropshire, UK",
+          "lat": 52.535,
+          "lng": -2.418,
+          "url": "https://www.sngbarratt.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The largest Jaguar parts supplier worldwide. HQ with workshop facilities.",
+            "fr": "Le plus grand fournisseur de pièces Jaguar au monde. Siège avec ateliers.",
+            "de": "Der größte Jaguar-Teilelieferant weltweit. Hauptsitz mit Werkstatt."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Martin Robey",
+          "address": "Nuneaton, Warwickshire, UK",
+          "lat": 52.523,
+          "lng": -1.466,
+          "url": "https://www.martinrobey.co.uk",
+          "covers": [
+            "etype",
+            "xk",
+            "mk2"
+          ],
+          "notes": {
+            "en": "Body panels, bulkheads, and restoration — especially valued for E-Type.",
+            "fr": "Panneaux de carrosserie, cloisons et restauration — particulièrement apprécié pour l'E-Type.",
+            "de": "Karosseriebleche, Spritzwände und Restaurierung — besonders geschätzt für den E-Type."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "David Manners Group",
+          "address": "Halesowen, West Midlands, UK",
+          "lat": 52.45,
+          "lng": -2.05,
+          "url": "https://www.davidmanners.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Halesowen-based multi-marque specialist (Jaguar, Daimler, Mini, Triumph).",
+            "fr": "Spécialiste multimarque basé à Halesowen (Jaguar, Daimler, Mini, Triumph).",
+            "de": "Multi-Marken-Spezialist mit Sitz in Halesowen (Jaguar, Daimler, Mini, Triumph)."
+          }
+        },
+        {
+          "country": "us",
+          "name": "XKs Unlimited",
+          "address": "San Luis Obispo, California, USA",
+          "lat": 35.28,
+          "lng": -120.66,
+          "url": "https://www.xks.com",
+          "covers": [
+            "etype",
+            "xk",
+            "mk2"
+          ],
+          "notes": {
+            "en": "Long-established US Jaguar specialist for the classic XK and E-Type era.",
+            "fr": "Spécialiste américain Jaguar de longue date pour l'ère XK et E-Type classique.",
+            "de": "Lange etablierter US-Jaguar-Spezialist für die klassische XK- und E-Type-Ära."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Welsh Enterprises",
+          "address": "Steubenville, Ohio, USA",
+          "lat": 40.37,
+          "lng": -80.62,
+          "url": "https://www.welshent.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Independent US Jaguar parts and service.",
+            "fr": "Pièces et services Jaguar indépendants aux États-Unis.",
+            "de": "Unabhängiger US-Anbieter für Jaguar-Teile und -Service."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Limora Oldtimer GmbH",
+          "address": "Aachen, Germany",
+          "lat": 50.78,
+          "lng": 6.08,
+          "url": "https://www.limora.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "German Jaguar parts supplier.",
+            "fr": "Fournisseur allemand de pièces Jaguar.",
+            "de": "Deutscher Jaguar-Teilelieferant."
+          }
+        }
+      ],
+      "articles": [],
+      "origin": "british"
+    },
+    {
+      "id": "mini",
+      "name": "Mini (classic)",
+      "models": [
+        {
+          "id": "mini",
+          "name": "Mini (Mk1–Mk7)",
+          "years": "1959-2000"
+        },
+        {
+          "id": "minicooper",
+          "name": "Mini Cooper",
+          "years": "1961-2000"
+        },
+        {
+          "id": "minicoopers",
+          "name": "Mini Cooper S",
+          "years": "1963-1971"
+        }
+      ],
+      "clubs": [
+        {
+          "country": "uk",
+          "name": "Mini Cooper Register",
+          "url": "https://www.minicooper.org",
+          "classifiedsUrl": "https://www.minicooper.org/classifieds/",
+          "covers": [
+            "minicooper",
+            "minicoopers"
+          ],
+          "notes": {
+            "en": "Dedicated to genuine Cooper and Cooper S cars. Strong on authenticity and provenance.",
+            "fr": "Dédié aux véritables Cooper et Cooper S. Solide sur l'authenticité et la provenance.",
+            "de": "Speziell für originale Cooper- und Cooper-S-Fahrzeuge. Stark bei Authentizität und Provenienz."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Mini Seven Racing Club",
+          "url": "https://www.mini7.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Historic Mini racing club but a great resource for any Mini owner interested in performance.",
+            "fr": "Club de course historique Mini, mais excellente ressource pour tout propriétaire de Mini intéressé par la performance.",
+            "de": "Historischer Mini-Rennclub, aber eine großartige Ressource für jeden leistungsinteressierten Mini-Besitzer."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Mini Owners of America",
+          "url": "https://www.miniownersofamerica.org",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-wide club for classic Mini owners. National events and chapter network.",
+            "fr": "Club à l'échelle américaine pour les propriétaires de Mini classique. Événements nationaux et réseau de sections.",
+            "de": "Landesweiter US-Club für klassische Mini-Besitzer. Nationale Events und Sektionen-Netzwerk."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Mini Mania Club",
+          "url": "https://www.minimania.com/community",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US classic Mini community curated by Mini Mania, the supplier. Forums and events.",
+            "fr": "Communauté américaine de la Mini classique, animée par Mini Mania, le fournisseur. Forums et événements.",
+            "de": "US-Community für klassische Minis, kuratiert vom Lieferanten Mini Mania. Foren und Events."
+          }
+        },
+        {
+          "country": "fr",
+          "name": "Mini Club de France",
+          "url": "https://www.miniclubdefrance.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The French classic Mini club. National meets and regional sections.",
+            "fr": "Le club français de la Mini classique. Rencontres nationales et sections régionales.",
+            "de": "Der französische Mini-Club. Nationale Treffen und regionale Sektionen."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Mini Drivers Club Deutschland (MDCD)",
+          "url": "https://www.mini-drivers-club.de",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "German classic Mini club covering both classic and modern MINI.",
+            "fr": "Club allemand de la Mini classique, couvrant la Mini classique et la MINI moderne.",
+            "de": "Deutscher Mini-Club, der sowohl klassische Mini als auch moderne MINI abdeckt."
+          }
+        }
+      ],
+      "suppliers": [
+        {
+          "country": "uk",
+          "name": "Mini Spares",
+          "url": "https://www.minispares.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The default UK Mini parts source. Huge catalogue from rebuild kits to trim.",
+            "fr": "La source britannique de référence pour les pièces Mini. Vaste catalogue, des kits de reconstruction à l'habillage.",
+            "de": "Die britische Standard-Teilequelle für Mini. Riesiger Katalog, von Reparatursätzen bis Verkleidung."
+          },
+          "searchUrlTemplate": "https://www.minispares.com/catalogsearch/result/?q={query}"
+        },
+        {
+          "country": "uk",
+          "name": "Mini Sport",
+          "url": "https://www.minisport.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Performance-leaning Mini specialist based in Padiham, Lancashire.",
+            "fr": "Spécialiste Mini orienté performance, basé à Padiham, Lancashire.",
+            "de": "Leistungsorientierter Mini-Spezialist in Padiham, Lancashire."
+          },
+          "searchUrlTemplate": "https://www.minisport.com/?s={query}"
+        },
+        {
+          "country": "uk",
+          "name": "Somerford Mini",
+          "url": "https://www.somerfordmini.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Christchurch-based Mini parts and restoration.",
+            "fr": "Pièces et restauration Mini, basé à Christchurch.",
+            "de": "Mini-Teile und Restaurierung, Sitz in Christchurch."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Mini Mania",
+          "url": "https://www.minimania.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "California-based. The largest US classic Mini parts supplier.",
+            "fr": "Basé en Californie. Le plus grand fournisseur américain de pièces pour Mini classique.",
+            "de": "Sitz in Kalifornien. Der größte US-Lieferant für klassische Mini-Teile."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Seven Mini Parts",
+          "url": "https://www.7ent.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "California-based. Long-established US classic Mini specialist.",
+            "fr": "Basé en Californie. Spécialiste américain de longue date pour la Mini classique.",
+            "de": "Sitz in Kalifornien. Lange etablierter US-Spezialist für klassische Minis."
+          }
+        },
+        {
+          "country": "fr",
+          "name": "Mini Spares France",
+          "url": "https://www.minispares.fr",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "French arm of Mini Spares with EU shipping and French-language ordering.",
+            "fr": "Antenne française de Mini Spares avec livraison UE et commande en français.",
+            "de": "Französische Niederlassung von Mini Spares mit EU-Versand und französischsprachiger Bestellung."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Mini-Sport Deutschland",
+          "url": "https://www.minisport.de",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "German Mini parts supplier. Strong on tuning and restoration parts.",
+            "fr": "Fournisseur allemand de pièces Mini. Solide sur les pièces de tuning et restauration.",
+            "de": "Deutscher Mini-Teilelieferant. Stark bei Tuning- und Restaurationsteilen."
+          }
+        },
+        {
+          "country": "any",
+          "name": "RockAuto",
+          "url": "https://www.rockauto.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-based online parts retailer with classic-Mini parts coverage. Ships internationally.",
+            "fr": "Détaillant de pièces en ligne basé aux États-Unis, couvre les pièces de Mini classique. Expédition internationale.",
+            "de": "Online-Teilehändler mit Sitz in den USA, deckt klassische Mini-Teile ab. Versendet international."
+          }
+        }
+      ],
+      "garages": [
+        {
+          "country": "uk",
+          "name": "Mini Spares",
+          "address": "Potters Bar, Hertfordshire, UK",
+          "lat": 51.69,
+          "lng": -0.18,
+          "url": "https://www.minispares.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The default UK Mini parts source with workshop facilities.",
+            "fr": "La source britannique de référence pour les pièces Mini, avec ateliers.",
+            "de": "Die britische Standard-Teilequelle für Mini, mit Werkstattfunktionen."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Mini Sport",
+          "address": "Padiham, Lancashire, UK",
+          "lat": 53.79,
+          "lng": -2.31,
+          "url": "https://www.minisport.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Performance-leaning Mini specialist with restoration workshop.",
+            "fr": "Spécialiste Mini orienté performance avec atelier de restauration.",
+            "de": "Leistungsorientierter Mini-Spezialist mit Restaurierungswerkstatt."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Somerford Mini",
+          "address": "Christchurch, Dorset, UK",
+          "lat": 50.74,
+          "lng": -1.78,
+          "url": "https://www.somerfordmini.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Mini parts and full restoration services.",
+            "fr": "Pièces Mini et services de restauration complets.",
+            "de": "Mini-Teile und komplette Restaurierungsdienste."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Mini Mania",
+          "address": "Nevada City, California, USA",
+          "lat": 39.26,
+          "lng": -121.02,
+          "url": "https://www.minimania.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The largest US classic Mini parts supplier with workshop services.",
+            "fr": "Le plus grand fournisseur américain de pièces pour Mini classique, avec services d'atelier.",
+            "de": "Der größte US-Lieferant für klassische Mini-Teile, mit Werkstattservice."
+          }
+        }
+      ],
+      "articles": [],
+      "origin": "british"
+    },
+    {
+      "id": "morris",
+      "name": "Morris",
+      "models": [
+        {
+          "id": "minor1000",
+          "name": "Minor 1000",
+          "years": "1956-1971"
+        },
+        {
+          "id": "traveller",
+          "name": "Minor Traveller",
+          "years": "1953-1971"
+        },
+        {
+          "id": "minorconv",
+          "name": "Minor Convertible",
+          "years": "1948-1969"
+        }
+      ],
+      "clubs": [
+        {
+          "country": "uk",
+          "name": "Morris Minor Owners Club (MMOC)",
+          "url": "https://www.mmoc.org.uk",
+          "classifiedsUrl": "https://www.mmoc.org.uk/classifieds/",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Largest single-marque club in Europe. Magazine 'Minor Matters', extensive branch network.",
+            "fr": "Le plus grand club monomarque d'Europe. Magazine « Minor Matters », vaste réseau de sections.",
+            "de": "Größter Einmarken-Club Europas. Magazin „Minor Matters\", umfassendes Niederlassungsnetz."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Morris Minor Registry",
+          "url": "https://www.morrisminorregistry.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The US Morris Minor community — small but enthusiastic. Registry, parts referrals, and meet-ups.",
+            "fr": "La communauté américaine de la Morris Minor — petite mais enthousiaste. Registre, orientations vers les pièces et rencontres.",
+            "de": "Die US-Morris-Minor-Community — klein, aber enthusiastisch. Register, Teile-Empfehlungen und Treffen."
+          }
+        }
+      ],
+      "suppliers": [
+        {
+          "country": "uk",
+          "name": "ESM Morris Minors",
+          "url": "https://www.morrisminors.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Beccles-based. Long-established and frequently recommended in MMOC circles.",
+            "fr": "Basé à Beccles. Établi de longue date et fréquemment recommandé dans les cercles du MMOC.",
+            "de": "Sitz in Beccles. Lange etabliert und oft empfohlen in den Kreisen des MMOC."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Charles Ware Morris Minor Centre",
+          "url": "https://www.morrisminor.org.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Bath-based restoration specialist as well as parts supplier.",
+            "fr": "Spécialiste de la restauration et fournisseur de pièces, basé à Bath.",
+            "de": "In Bath ansässiger Restaurierungsspezialist und Teilelieferant."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Bull Motif",
+          "url": "https://www.bullmotif.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Morris Minor parts specialist with a strong online catalogue.",
+            "fr": "Spécialiste des pièces Morris Minor avec un catalogue en ligne solide.",
+            "de": "Morris-Minor-Teilespezialist mit starkem Online-Katalog."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Moss Motors",
+          "url": "https://mossmotors.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "California-based. Stocks selected Morris Minor parts as part of its wider British classic catalogue.",
+            "fr": "Basé en Californie. Pièces Morris Minor sélectionnées dans son large catalogue de classiques britanniques.",
+            "de": "Sitz in Kalifornien. Ausgewählte Morris-Minor-Teile als Teil des breiteren Klassiker-Katalogs."
+          },
+          "searchUrlTemplate": "https://mossmotors.com/search?q={query}"
+        },
+        {
+          "country": "any",
+          "name": "RockAuto",
+          "url": "https://www.rockauto.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-based online parts retailer — limited Morris Minor coverage but worth checking. Ships internationally.",
+            "fr": "Détaillant de pièces en ligne basé aux États-Unis — couverture Morris Minor limitée mais à vérifier. Expédition internationale.",
+            "de": "Online-Teilehändler mit Sitz in den USA — begrenzte Morris-Minor-Abdeckung, aber einen Blick wert. Versendet international."
+          }
+        }
+      ],
+      "garages": [
+        {
+          "country": "uk",
+          "name": "ESM Morris Minors",
+          "address": "Beccles, Suffolk, UK",
+          "lat": 52.46,
+          "lng": 1.56,
+          "url": "https://www.morrisminors.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Long-established Morris Minor parts and restoration specialist.",
+            "fr": "Spécialiste de longue date des pièces et de la restauration Morris Minor.",
+            "de": "Lange etablierter Spezialist für Morris-Minor-Teile und -Restaurierung."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Charles Ware Morris Minor Centre",
+          "address": "Bath, UK",
+          "lat": 51.38,
+          "lng": -2.36,
+          "url": "https://www.morrisminor.org.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Bath-based restoration specialist as well as parts supplier.",
+            "fr": "Spécialiste de la restauration et fournisseur de pièces, basé à Bath.",
+            "de": "In Bath ansässiger Restaurierungsspezialist und Teilelieferant."
+          }
+        }
+      ],
+      "articles": [],
+      "origin": "british"
+    },
+    {
+      "id": "austinhealey",
+      "name": "Austin-Healey",
+      "models": [
+        {
+          "id": "100",
+          "name": "100/4 & 100/6",
+          "years": "1953-1959"
+        },
+        {
+          "id": "3000",
+          "name": "3000 (Mk I–III)",
+          "years": "1959-1968"
+        },
+        {
+          "id": "sprite",
+          "name": "Sprite (Mk I–IV)",
+          "years": "1958-1971"
+        }
+      ],
+      "clubs": [
+        {
+          "country": "uk",
+          "name": "Austin-Healey Club",
+          "url": "https://www.austin-healey-club.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The principal UK club for all Austin-Healey models. Strong technical and historical resources.",
+            "fr": "Le club britannique principal pour tous les modèles Austin-Healey. Solides ressources techniques et historiques.",
+            "de": "Der britische Hauptclub für alle Austin-Healey-Modelle. Starke technische und historische Ressourcen."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Austin-Healey Club of America (AHCA)",
+          "url": "https://www.healeyclub.org",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The principal US club for Austin-Healey owners. National Conclave, registries, and chapter network.",
+            "fr": "Le club américain principal pour les propriétaires Austin-Healey. National Conclave, registres et réseau de sections.",
+            "de": "Der US-Hauptclub für Austin-Healey-Besitzer. National Conclave, Register und Sektionen-Netzwerk."
+          }
+        },
+        {
+          "country": "fr",
+          "name": "Austin-Healey Club de France",
+          "url": "https://www.austinhealeyclub.fr",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The French Austin-Healey club. Regular meets and technical advice.",
+            "fr": "Le club Austin-Healey français. Rencontres régulières et conseils techniques.",
+            "de": "Der französische Austin-Healey-Club. Regelmäßige Treffen und technische Beratung."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Austin-Healey Club Deutschland",
+          "url": "https://www.austin-healey-club.de",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "German Austin-Healey club. Strong on the big Healeys (100 and 3000) and Sprites.",
+            "fr": "Club Austin-Healey allemand. Solide sur les big Healeys (100 et 3000) et les Sprite.",
+            "de": "Deutscher Austin-Healey-Club. Stark bei den großen Healeys (100 und 3000) und Sprites."
+          }
+        }
+      ],
+      "suppliers": [
+        {
+          "country": "uk",
+          "name": "AH Spares",
+          "url": "https://www.ahspares.co.uk",
+          "covers": [
+            "100",
+            "3000"
+          ],
+          "notes": {
+            "en": "Southam-based. The go-to supplier for the big Healeys.",
+            "fr": "Basé à Southam. Le fournisseur de référence pour les big Healeys.",
+            "de": "Sitz in Southam. Die erste Adresse für die großen Healeys."
+          },
+          "searchUrlTemplate": "https://www.ahspares.co.uk/?s={query}"
+        },
+        {
+          "country": "uk",
+          "name": "Cape International",
+          "url": "https://www.capeinternational.com",
+          "covers": [
+            "100",
+            "3000",
+            "sprite"
+          ],
+          "notes": {
+            "en": "Sussex-based Austin-Healey specialist offering parts and restoration.",
+            "fr": "Spécialiste Austin-Healey basé dans le Sussex, proposant pièces et restauration.",
+            "de": "Austin-Healey-Spezialist in Sussex, bietet Teile und Restaurierung."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Healey Surgeons",
+          "url": "https://www.healeysurgeons.com",
+          "covers": [
+            "100",
+            "3000"
+          ],
+          "notes": {
+            "en": "Maryland-based US Austin-Healey specialist focused on the big Healeys.",
+            "fr": "Spécialiste américain Austin-Healey basé dans le Maryland, axé sur les big Healeys.",
+            "de": "Austin-Healey-Spezialist in Maryland, fokussiert auf die großen Healeys."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Moss Motors",
+          "url": "https://mossmotors.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "California-based. Stocks comprehensive Austin-Healey parts including Sprite.",
+            "fr": "Basé en Californie. Stock complet de pièces Austin-Healey, y compris Sprite.",
+            "de": "Sitz in Kalifornien. Umfassender Austin-Healey-Teile-Bestand, inklusive Sprite."
+          },
+          "searchUrlTemplate": "https://mossmotors.com/search?q={query}"
+        },
+        {
+          "country": "fr",
+          "name": "Anglo Parts",
+          "url": "https://www.angloparts.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Pan-European British classic parts supplier with French ordering.",
+            "fr": "Fournisseur paneuropéen de pièces pour classiques britanniques, avec commande en français.",
+            "de": "Paneuropäischer Lieferant für klassische britische Teile mit französischer Bestellung."
+          },
+          "searchUrlTemplate": "https://www.angloparts.com/search?q={query}"
+        },
+        {
+          "country": "de",
+          "name": "Limora Oldtimer GmbH",
+          "url": "https://www.limora.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Aachen-based. Stocks Austin-Healey parts as part of its wider British classic catalogue.",
+            "fr": "Basé à Aix-la-Chapelle. Stock de pièces Austin-Healey dans son large catalogue de classiques britanniques.",
+            "de": "Sitz in Aachen. Führt Austin-Healey-Teile als Teil des umfangreichen Klassiker-Katalogs."
+          },
+          "searchUrlTemplate": "https://www.limora.com/search?q={query}"
+        },
+        {
+          "country": "any",
+          "name": "RockAuto",
+          "url": "https://www.rockauto.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-based online parts retailer with classic Austin-Healey coverage (100, 3000, Sprite). Ships internationally.",
+            "fr": "Détaillant de pièces en ligne basé aux États-Unis, couvre les Austin-Healey classiques (100, 3000, Sprite). Expédition internationale.",
+            "de": "Online-Teilehändler mit Sitz in den USA, deckt klassische Austin-Healeys (100, 3000, Sprite) ab. Versendet international."
+          }
+        }
+      ],
+      "garages": [
+        {
+          "country": "uk",
+          "name": "AH Spares",
+          "address": "Southam, Warwickshire, UK",
+          "lat": 52.26,
+          "lng": -1.39,
+          "url": "https://www.ahspares.co.uk",
+          "covers": [
+            "100",
+            "3000"
+          ],
+          "notes": {
+            "en": "The go-to UK supplier for the big Healeys with workshop services.",
+            "fr": "Le fournisseur britannique de référence pour les big Healeys, avec services d'atelier.",
+            "de": "Die britische Top-Adresse für die großen Healeys, mit Werkstattservice."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Cape International",
+          "address": "West Sussex, UK",
+          "lat": 50.93,
+          "lng": -0.65,
+          "url": "https://www.capeinternational.com",
+          "covers": [
+            "100",
+            "3000",
+            "sprite"
+          ],
+          "notes": {
+            "en": "Sussex-based Austin-Healey specialist offering parts and restoration.",
+            "fr": "Spécialiste Austin-Healey basé dans le Sussex, proposant pièces et restauration.",
+            "de": "Austin-Healey-Spezialist in Sussex, bietet Teile und Restaurierung."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Healey Surgeons",
+          "address": "Severn, Maryland, USA",
+          "lat": 39.15,
+          "lng": -76.66,
+          "url": "https://www.healeysurgeons.com",
+          "covers": [
+            "100",
+            "3000"
+          ],
+          "notes": {
+            "en": "US Austin-Healey specialist focused on the big Healeys.",
+            "fr": "Spécialiste américain Austin-Healey axé sur les big Healeys.",
+            "de": "US-Austin-Healey-Spezialist, fokussiert auf die großen Healeys."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Limora Oldtimer GmbH",
+          "address": "Aachen, Germany",
+          "lat": 50.78,
+          "lng": 6.08,
+          "url": "https://www.limora.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "German supplier with Austin-Healey parts in catalogue.",
+            "fr": "Fournisseur allemand avec pièces Austin-Healey au catalogue.",
+            "de": "Deutscher Lieferant mit Austin-Healey-Teilen im Katalog."
+          }
+        }
+      ],
+      "articles": [],
+      "origin": "british"
+    },
+    {
+      "id": "vw",
+      "name": "Volkswagen",
+      "models": [
+        {
+          "id": "beetle",
+          "name": "Beetle (Type 1)",
+          "years": "1945-2003"
+        },
+        {
+          "id": "t1",
+          "name": "Transporter T1 (Split Screen)",
+          "years": "1950-1967"
+        },
+        {
+          "id": "t2",
+          "name": "Transporter T2 (Bay Window)",
+          "years": "1967-1979"
+        },
+        {
+          "id": "karmannghia",
+          "name": "Karmann Ghia",
+          "years": "1955-1974"
+        },
+        {
+          "id": "type3",
+          "name": "Type 3 (1500/1600)",
+          "years": "1961-1973"
+        },
+        {
+          "id": "golfmk1",
+          "name": "Golf Mk1 (incl. GTI)",
+          "years": "1974-1983"
+        }
+      ],
+      "clubs": [
+        {
+          "country": "uk",
+          "name": "Volkswagen Owners' Club (Great Britain)",
+          "url": "https://www.vwocgb.com",
+          "classifiedsUrl": "https://www.vwocgb.com/classifieds/",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The principal UK club for all Volkswagen models, classic and modern. Magazine, regional sections, and an active forum.",
+            "fr": "Le club britannique principal pour tous les modèles Volkswagen, classiques et modernes. Magazine, sections régionales et forum actif.",
+            "de": "Der britische Hauptclub für alle Volkswagen-Modelle, klassisch und modern. Magazin, regionale Sektionen und aktives Forum."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Historic Volkswagen Club",
+          "url": "https://www.historicvws.org.uk",
+          "covers": [
+            "beetle",
+            "t1",
+            "t2",
+            "karmannghia",
+            "type3"
+          ],
+          "notes": {
+            "en": "Dedicated to pre-1967 air-cooled VWs. Strong on originality and provenance for split-window Beetles, early Transporters, Ghias and Type 3s.",
+            "fr": "Dédié aux VW à air refroidi d'avant 1967. Solide sur l'originalité et la provenance des Coccinelles à vitre fendue, premiers Transporters, Ghias et Type 3.",
+            "de": "Spezialisiert auf luftgekühlte VW vor 1967. Stark bei Originalität und Provenienz für Brezelfenster-Käfer, frühe Transporter, Ghia und Type 3."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Split Screen Van Club",
+          "url": "https://www.ssvc.org.uk",
+          "classifiedsUrl": "https://www.ssvc.org.uk/classifieds/",
+          "covers": [
+            "t1"
+          ],
+          "notes": {
+            "en": "Single-model UK club for the Split Screen Transporter (1950-1967). Magazine, technical advice, and a large national gathering.",
+            "fr": "Club britannique monomodèle pour le Transporter Split Screen (1950-1967). Magazine, conseils techniques et grand rassemblement national.",
+            "de": "Britischer Einzelmodell-Club für den Split-Screen-Transporter (1950-1967). Magazin, technische Beratung und großes nationales Treffen."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Type 2 Owners Club",
+          "url": "https://www.type2owners.co.uk",
+          "covers": [
+            "t2"
+          ],
+          "notes": {
+            "en": "UK club for Bay Window Transporters and campers. Active forum and regional events.",
+            "fr": "Club britannique pour les Transporters Bay Window et campers. Forum actif et événements régionaux.",
+            "de": "Britischer Club für Bay-Window-Transporter und Camper. Aktives Forum und regionale Events."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Karmann Ghia Owners Club GB",
+          "url": "https://www.karmannghiaownersclub.co.uk",
+          "classifiedsUrl": "https://www.karmannghiaownersclub.co.uk/classifieds/",
+          "covers": [
+            "karmannghia"
+          ],
+          "notes": {
+            "en": "Single-model UK club for the Karmann Ghia. Helpful for parts sourcing on this rarer body style.",
+            "fr": "Club britannique monomodèle pour la Karmann Ghia. Utile pour trouver des pièces sur cette carrosserie plus rare.",
+            "de": "Britischer Einzelmodell-Club für die Karmann Ghia. Hilfreich bei der Teilebeschaffung für diese seltenere Karosserieform."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Mk1 Golf Owners Club",
+          "url": "https://www.mk1golfownersclub.co.uk",
+          "classifiedsUrl": "https://www.mk1golfownersclub.co.uk/classifieds/",
+          "covers": [
+            "golfmk1"
+          ],
+          "notes": {
+            "en": "UK club for Mk1 Golf and Golf GTI owners. Forum, events, and shared technical resources.",
+            "fr": "Club britannique pour les propriétaires de Golf Mk1 et Golf GTI. Forum, événements et ressources techniques partagées.",
+            "de": "Britischer Club für Mk1-Golf- und Golf-GTI-Besitzer. Forum, Events und gemeinsame Technik-Ressourcen."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Vintage Volkswagen Club of America (VVWCA)",
+          "url": "https://www.vvwca.com",
+          "covers": [
+            "beetle",
+            "t1",
+            "t2",
+            "karmannghia",
+            "type3"
+          ],
+          "notes": {
+            "en": "The principal US club for air-cooled VWs. National conventions, magazine, and regional chapters.",
+            "fr": "Le club américain principal pour les VW à air refroidi. Conventions nationales, magazine et sections régionales.",
+            "de": "Der US-Hauptclub für luftgekühlte VW. Nationale Conventions, Magazin und regionale Sektionen."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Karmann Ghia Owners International",
+          "url": "https://www.kgoc.org",
+          "covers": [
+            "karmannghia"
+          ],
+          "notes": {
+            "en": "US-based but globally-oriented Karmann Ghia community. Strong technical knowledge and parts resources.",
+            "fr": "Communauté Karmann Ghia basée aux États-Unis mais orientée mondialement. Solides connaissances techniques et ressources pièces.",
+            "de": "In den USA ansässige, aber global ausgerichtete Karmann-Ghia-Community. Starkes technisches Wissen und Teile-Ressourcen."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Type 2 Inc. Community",
+          "url": "https://www.thesamba.com",
+          "covers": [
+            "t1",
+            "t2"
+          ],
+          "notes": {
+            "en": "The Samba is the de-facto US (and global) classic VW community hub — forums, classifieds, technical archive.",
+            "fr": "The Samba est le pôle de fait de la communauté américaine (et mondiale) du VW classique — forums, petites annonces, archives techniques.",
+            "de": "The Samba ist faktisch der US- (und globale) Hub der klassischen VW-Community — Foren, Anzeigen, Technikarchiv."
+          }
+        },
+        {
+          "country": "fr",
+          "name": "Cox Club de France",
+          "url": "https://www.coxclubdefrance.com",
+          "covers": [
+            "beetle"
+          ],
+          "notes": {
+            "en": "The French classic Beetle club. National meets and regional sections.",
+            "fr": "Le club français de la Coccinelle classique. Rencontres nationales et sections régionales.",
+            "de": "Der französische Käfer-Club. Nationale Treffen und regionale Sektionen."
+          }
+        },
+        {
+          "country": "fr",
+          "name": "VW Combi France",
+          "url": "https://www.vwcombifrance.com",
+          "covers": [
+            "t1",
+            "t2"
+          ],
+          "notes": {
+            "en": "French community for classic VW Transporters (T1, T2). Active forum and events calendar.",
+            "fr": "Communauté française pour les Transporters VW classiques (T1, T2). Forum actif et calendrier d'événements.",
+            "de": "Französische Community für klassische VW-Transporter (T1, T2). Aktives Forum und Veranstaltungskalender."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Volkswagen Klassik",
+          "url": "https://www.volkswagen-classic.de",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Volkswagen's official heritage division. Authoritative on history, parts authenticity, and classic events.",
+            "fr": "Division héritage officielle de Volkswagen. Référence en histoire, authenticité des pièces et événements classiques.",
+            "de": "Offizielle Heritage-Abteilung von Volkswagen. Maßgeblich bei Geschichte, Teile-Authentizität und Klassiker-Events."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Käfer Club Deutschland",
+          "url": "https://www.kaefer-club.de",
+          "covers": [
+            "beetle"
+          ],
+          "notes": {
+            "en": "German Beetle club. Strong technical and historical community for Type 1 owners.",
+            "fr": "Club allemand de la Coccinelle. Communauté technique et historique solide pour les propriétaires de Type 1.",
+            "de": "Deutscher Käfer-Club. Starke technische und historische Community für Type-1-Besitzer."
+          }
+        },
+        {
+          "country": "de",
+          "name": "T1-Bus Veteranen",
+          "url": "https://www.t1-bus.de",
+          "covers": [
+            "t1"
+          ],
+          "notes": {
+            "en": "German Split Screen Transporter community. Restoration know-how and parts referrals.",
+            "fr": "Communauté allemande des Transporters Split Screen. Savoir-faire de restauration et orientations vers les pièces.",
+            "de": "Deutsche Split-Screen-Transporter-Community. Restaurierungs-Know-how und Teile-Empfehlungen."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Mk1-Forum",
+          "url": "https://www.mk1-forum.de",
+          "covers": [
+            "golfmk1"
+          ],
+          "notes": {
+            "en": "German Mk1 Golf community. Forum, classifieds, and technical archive.",
+            "fr": "Communauté allemande de la Golf Mk1. Forum, petites annonces et archives techniques.",
+            "de": "Deutsche Mk1-Golf-Community. Forum, Anzeigen und technisches Archiv."
+          }
+        }
+      ],
+      "suppliers": [
+        {
+          "country": "uk",
+          "name": "Heritage Parts Centre",
+          "url": "https://www.heritagepartscentre.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Brighton-based. Vast catalogue spanning air-cooled classics through Mk1/Mk2 Golf and beyond. The default UK starting point.",
+            "fr": "Basé à Brighton. Vaste catalogue allant des classiques à air refroidi jusqu'aux Golf Mk1/Mk2 et au-delà. Point de départ britannique par excellence.",
+            "de": "Sitz in Brighton. Riesiger Katalog von luftgekühlten Klassikern bis hin zu Mk1/Mk2 Golf und darüber hinaus. Standard-Anlaufstelle in Großbritannien."
+          },
+          "searchUrlTemplate": "https://www.heritagepartscentre.com/uk/catalogsearch/result/?q={query}"
+        },
+        {
+          "country": "uk",
+          "name": "Just Kampers",
+          "url": "https://www.justkampers.com",
+          "covers": [
+            "t1",
+            "t2"
+          ],
+          "notes": {
+            "en": "Hampshire-based VW camper specialist. Strong on Bay Window and Split Screen parts and accessories.",
+            "fr": "Spécialiste VW camper basé dans le Hampshire. Solide en pièces et accessoires Bay Window et Split Screen.",
+            "de": "VW-Camper-Spezialist in Hampshire. Stark bei Teilen und Zubehör für Bay Window und Split Screen."
+          },
+          "searchUrlTemplate": "https://www.justkampers.com/?s={query}"
+        },
+        {
+          "country": "uk",
+          "name": "Volkspares",
+          "url": "https://www.volkspares.co.uk",
+          "covers": [
+            "beetle",
+            "t1",
+            "t2",
+            "type3"
+          ],
+          "notes": {
+            "en": "Long-established London VW air-cooled specialist. Beetle, Type 2 and Type 3 parts plus engine rebuilds.",
+            "fr": "Spécialiste londonien de longue date pour VW à air refroidi. Pièces Coccinelle, Type 2 et Type 3, plus révisions moteur.",
+            "de": "Lange etablierter Londoner Luftkühler-VW-Spezialist. Käfer-, Type-2- und Type-3-Teile sowie Motorinstandsetzungen."
+          },
+          "searchUrlTemplate": "https://www.volkspares.co.uk/?s={query}"
+        },
+        {
+          "country": "uk",
+          "name": "Custom & Commercial",
+          "url": "https://www.customandcommercial.com",
+          "covers": [
+            "t1",
+            "t2"
+          ],
+          "notes": {
+            "en": "Split Screen and Bay Window Transporter specialist with a strong reputation for restoration and trim.",
+            "fr": "Spécialiste Transporter Split Screen et Bay Window, avec solide réputation en restauration et habillage.",
+            "de": "Spezialist für Split-Screen- und Bay-Window-Transporter mit gutem Ruf bei Restaurierung und Verkleidung."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Megabug",
+          "url": "https://www.megabug.co.uk",
+          "covers": [
+            "beetle"
+          ],
+          "notes": {
+            "en": "UK Beetle parts specialist with a broad catalogue covering everything from trim to mechanical components.",
+            "fr": "Spécialiste britannique des pièces Coccinelle avec un large catalogue, de l'habillage aux composants mécaniques.",
+            "de": "Britischer Käfer-Teilespezialist mit breitem Katalog, von Verkleidung bis Mechanik."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Wolfsburg West",
+          "url": "https://www.wolfsburgwest.com",
+          "covers": [
+            "beetle",
+            "t1",
+            "t2",
+            "karmannghia"
+          ],
+          "notes": {
+            "en": "California-based. The US benchmark for high-quality reproduction parts for air-cooled VWs.",
+            "fr": "Basé en Californie. La référence américaine pour les pièces de reproduction haute qualité pour VW à air refroidi.",
+            "de": "Sitz in Kalifornien. Der US-Maßstab für hochwertige Reproduktionsteile für luftgekühlte VW."
+          }
+        },
+        {
+          "country": "us",
+          "name": "CIP1",
+          "url": "https://www.cip1.com",
+          "covers": [
+            "beetle",
+            "t1",
+            "t2",
+            "karmannghia",
+            "type3"
+          ],
+          "notes": {
+            "en": "California-based. Vast US classic VW catalogue with broad model coverage.",
+            "fr": "Basé en Californie. Vaste catalogue américain de VW classiques, large couverture de modèles.",
+            "de": "Sitz in Kalifornien. Großer US-Katalog für klassische VW mit breiter Modellabdeckung."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Mid America Motorworks",
+          "url": "https://www.mamotorworks.com",
+          "covers": [
+            "beetle"
+          ],
+          "notes": {
+            "en": "Illinois-based. Long-established US Beetle parts supplier (also Corvette and other classics).",
+            "fr": "Basé dans l'Illinois. Fournisseur américain de longue date de pièces Coccinelle (aussi Corvette et autres classiques).",
+            "de": "Sitz in Illinois. Lange etablierter US-Lieferant für Käfer-Teile (auch Corvette und andere Klassiker)."
+          }
+        },
+        {
+          "country": "fr",
+          "name": "Mecatechnic",
+          "url": "https://www.mecatechnic.com",
+          "covers": [
+            "beetle",
+            "t1",
+            "t2",
+            "karmannghia",
+            "golfmk1"
+          ],
+          "notes": {
+            "en": "Major French classic VW parts supplier. French-language catalogue with EU shipping.",
+            "fr": "Fournisseur français majeur de pièces pour VW classiques. Catalogue en français avec livraison UE.",
+            "de": "Bedeutender französischer Lieferant für klassische VW-Teile. Französischer Katalog mit EU-Versand."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Volkswagen Classic Parts",
+          "url": "https://www.volkswagen-classic-parts.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Volkswagen's official classic parts arm. Authentic OE parts for all classic VW models.",
+            "fr": "Branche officielle des pièces classiques de Volkswagen. Pièces OE authentiques pour tous les modèles VW classiques.",
+            "de": "Offizielle Klassikteile-Abteilung von Volkswagen. Authentische OE-Teile für alle klassischen VW-Modelle."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Bus-OK GmbH",
+          "url": "https://www.bus-ok.de",
+          "covers": [
+            "t1",
+            "t2"
+          ],
+          "notes": {
+            "en": "German Transporter specialist. Restoration parts and trim for T1 and T2 buses.",
+            "fr": "Spécialiste allemand du Transporter. Pièces de restauration et habillage pour les bus T1 et T2.",
+            "de": "Deutscher Transporter-Spezialist. Restaurations- und Verkleidungsteile für T1- und T2-Busse."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Käfer-Pieces",
+          "url": "https://www.kaefer-pieces.de",
+          "covers": [
+            "beetle",
+            "karmannghia"
+          ],
+          "notes": {
+            "en": "German Beetle and Karmann Ghia parts specialist.",
+            "fr": "Spécialiste allemand des pièces pour Coccinelle et Karmann Ghia.",
+            "de": "Deutscher Spezialist für Käfer- und Karmann-Ghia-Teile."
+          }
+        },
+        {
+          "country": "any",
+          "name": "RockAuto",
+          "url": "https://www.rockauto.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-based online parts retailer with extensive classic VW coverage (Beetle, Type 2, Type 3, Ghia, Mk1 Golf). Ships internationally.",
+            "fr": "Détaillant de pièces en ligne basé aux États-Unis, couvre largement les VW classiques (Coccinelle, Type 2, Type 3, Ghia, Golf Mk1). Expédition internationale.",
+            "de": "Online-Teilehändler mit Sitz in den USA, breite Abdeckung klassischer VW (Käfer, Type 2, Type 3, Ghia, Mk1 Golf). Versendet international."
+          }
+        }
+      ],
+      "garages": [
+        {
+          "country": "uk",
+          "name": "Heritage Parts Centre",
+          "address": "Rottingdean, Brighton, UK",
+          "lat": 50.81,
+          "lng": -0.06,
+          "url": "https://www.heritagepartscentre.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The default UK VW classic parts and workshop hub.",
+            "fr": "Le pôle britannique de référence pour les pièces et l'atelier VW classique.",
+            "de": "Die britische Standard-Anlaufstelle für klassische VW-Teile und Werkstatt."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Just Kampers",
+          "address": "Owslebury, Hampshire, UK",
+          "lat": 51.01,
+          "lng": -1.27,
+          "url": "https://www.justkampers.com",
+          "covers": [
+            "t1",
+            "t2"
+          ],
+          "notes": {
+            "en": "Hampshire-based VW camper specialist with workshop.",
+            "fr": "Spécialiste VW camper basé dans le Hampshire, avec atelier.",
+            "de": "VW-Camper-Spezialist in Hampshire, mit Werkstatt."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Volkspares",
+          "address": "Tooting, London, UK",
+          "lat": 51.43,
+          "lng": -0.16,
+          "url": "https://www.volkspares.co.uk",
+          "covers": [
+            "beetle",
+            "t1",
+            "t2",
+            "type3"
+          ],
+          "notes": {
+            "en": "London air-cooled specialist with engine rebuilds.",
+            "fr": "Spécialiste londonien des moteurs à air refroidi, avec révisions moteur.",
+            "de": "Londoner Spezialist für Luftkühler-VW, inklusive Motorinstandsetzung."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Custom & Commercial",
+          "address": "Walthamstow, London, UK",
+          "lat": 51.59,
+          "lng": -0.02,
+          "url": "https://www.customandcommercial.com",
+          "covers": [
+            "t1",
+            "t2"
+          ],
+          "notes": {
+            "en": "Split Screen and Bay Window restoration and trim.",
+            "fr": "Restauration et habillage Split Screen et Bay Window.",
+            "de": "Restaurierung und Verkleidung für Split Screen und Bay Window."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Wolfsburg West",
+          "address": "Anaheim, California, USA",
+          "lat": 33.84,
+          "lng": -117.91,
+          "url": "https://www.wolfsburgwest.com",
+          "covers": [
+            "beetle",
+            "t1",
+            "t2",
+            "karmannghia"
+          ],
+          "notes": {
+            "en": "US benchmark for reproduction parts for air-cooled VWs.",
+            "fr": "Référence américaine pour les pièces de reproduction pour VW à air refroidi.",
+            "de": "US-Maßstab für Reproduktionsteile für luftgekühlte VW."
+          }
+        },
+        {
+          "country": "us",
+          "name": "CIP1",
+          "address": "Newcastle, California, USA",
+          "lat": 38.87,
+          "lng": -121.13,
+          "url": "https://www.cip1.com",
+          "covers": [
+            "beetle",
+            "t1",
+            "t2",
+            "karmannghia",
+            "type3"
+          ],
+          "notes": {
+            "en": "Vast US classic VW catalogue with broad model coverage.",
+            "fr": "Vaste catalogue américain de VW classiques avec large couverture de modèles.",
+            "de": "Großer US-Katalog für klassische VW mit breiter Modellabdeckung."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Volkswagen Klassik",
+          "address": "Wolfsburg, Germany",
+          "lat": 52.42,
+          "lng": 10.78,
+          "url": "https://www.volkswagen-classic.de",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "VW's official heritage division and classic parts arm.",
+            "fr": "Division héritage officielle de VW et branche des pièces classiques.",
+            "de": "Offizielle Heritage-Abteilung von VW und Klassikteile-Bereich."
+          }
+        },
+        {
+          "country": "de",
+          "name": "Limora Oldtimer GmbH",
+          "address": "Aachen, Germany",
+          "lat": 50.78,
+          "lng": 6.08,
+          "url": "https://www.limora.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Major German classic VW parts supplier.",
+            "fr": "Fournisseur allemand majeur de pièces pour VW classiques.",
+            "de": "Bedeutender deutscher Lieferant für klassische VW-Teile."
+          }
+        }
+      ],
+      "articles": [],
+      "origin": "german"
+    },
+    {
+      "id": "chevrolet",
+      "name": "Chevrolet",
+      "models": [
+        {
+          "id": "camaro",
+          "name": "Camaro (1st & 2nd gen)",
+          "years": "1967-1981"
+        },
+        {
+          "id": "corvette",
+          "name": "Corvette (C1–C3)",
+          "years": "1953-1982"
+        },
+        {
+          "id": "belair",
+          "name": "Bel Air",
+          "years": "1950-1975"
+        },
+        {
+          "id": "chevelle",
+          "name": "Chevelle",
+          "years": "1964-1977"
+        },
+        {
+          "id": "nova",
+          "name": "Nova",
+          "years": "1962-1979"
+        },
+        {
+          "id": "impala",
+          "name": "Impala",
+          "years": "1958-1985"
+        },
+        {
+          "id": "elcamino",
+          "name": "El Camino",
+          "years": "1959-1987"
+        }
+      ],
+      "clubs": [
+        {
+          "country": "us",
+          "name": "Vintage Chevrolet Club of America (VCCA)",
+          "url": "https://www.vcca.org",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The principal US club for vintage Chevrolet vehicles. Magazine 'Generator & Distributor', national meets, regional sections.",
+            "fr": "Le club américain principal pour les Chevrolet d'époque. Magazine « Generator & Distributor », rencontres nationales, sections régionales.",
+            "de": "Der US-Hauptclub für Vintage-Chevrolets. Magazin „Generator & Distributor\", nationale Treffen, regionale Sektionen."
+          }
+        },
+        {
+          "country": "us",
+          "name": "National Corvette Restorers Society (NCRS)",
+          "url": "https://www.ncrs.org",
+          "covers": [
+            "corvette"
+          ],
+          "notes": {
+            "en": "The dedicated US Corvette restoration authority. Judging standards, registries, and technical resources.",
+            "fr": "L'autorité américaine dédiée à la restauration Corvette. Normes de jugement, registres et ressources techniques.",
+            "de": "Die dedizierte US-Autorität für Corvette-Restaurierung. Beurteilungsstandards, Register und technische Ressourcen."
+          }
+        },
+        {
+          "country": "us",
+          "name": "United States Camaro Club",
+          "url": "https://www.uscamaroclub.com",
+          "covers": [
+            "camaro"
+          ],
+          "notes": {
+            "en": "US club focused on first- and second-generation Camaro owners.",
+            "fr": "Club américain axé sur les propriétaires de Camaro de première et deuxième génération.",
+            "de": "US-Club, fokussiert auf Camaro-Besitzer der ersten und zweiten Generation."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Tri-Five Chevy",
+          "url": "https://www.trifive.com",
+          "covers": [
+            "belair"
+          ],
+          "notes": {
+            "en": "Community for 1955–1957 Tri-Five Bel Air, 210 and 150 owners. Forum and registry.",
+            "fr": "Communauté pour les propriétaires de Bel Air, 210 et 150 « Tri-Five » 1955–1957. Forum et registre.",
+            "de": "Community für Besitzer der „Tri-Five\" Bel Air, 210 und 150 (1955–1957). Forum und Register."
+          }
+        },
+        {
+          "country": "us",
+          "name": "American Chevelle Enthusiasts Society",
+          "url": "https://www.aceonline.com",
+          "covers": [
+            "chevelle",
+            "elcamino"
+          ],
+          "notes": {
+            "en": "US club for Chevelle and El Camino owners — registry, magazine, and national event.",
+            "fr": "Club américain pour les propriétaires de Chevelle et El Camino — registre, magazine et événement national.",
+            "de": "US-Club für Chevelle- und El-Camino-Besitzer — Register, Magazin und nationale Veranstaltung."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "American Auto Club Great Britain",
+          "url": "https://www.aacgb.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "UK club for owners of American classics — Chevy, Ford, Dodge, etc. Regular meets and shows.",
+            "fr": "Club britannique pour les propriétaires de classiques américaines — Chevy, Ford, Dodge, etc. Rencontres et salons réguliers.",
+            "de": "Britischer Club für Besitzer amerikanischer Klassiker — Chevy, Ford, Dodge usw. Regelmäßige Treffen und Shows."
+          }
+        },
+        {
+          "country": "de",
+          "name": "US Car Club Deutschland",
+          "url": "https://www.us-car-club.de",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "German enthusiast community for American classic cars including Chevrolet.",
+            "fr": "Communauté allemande de passionnés pour les classiques américaines, dont Chevrolet.",
+            "de": "Deutsche Enthusiasten-Community für amerikanische Klassiker einschließlich Chevrolet."
+          }
+        }
+      ],
+      "suppliers": [
+        {
+          "country": "us",
+          "name": "Eckler's",
+          "url": "https://www.ecklers.com",
+          "searchUrlTemplate": "https://www.ecklers.com/search?q={query}",
+          "covers": [
+            "corvette",
+            "camaro",
+            "belair",
+            "chevelle",
+            "nova",
+            "impala",
+            "elcamino"
+          ],
+          "notes": {
+            "en": "Florida-based. Long-established Corvette and Chevy parts specialist.",
+            "fr": "Basé en Floride. Spécialiste de longue date des pièces Corvette et Chevy.",
+            "de": "Sitz in Florida. Lange etablierter Spezialist für Corvette- und Chevy-Teile."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Mid America Motorworks",
+          "url": "https://www.mamotorworks.com",
+          "covers": [
+            "corvette"
+          ],
+          "notes": {
+            "en": "Illinois-based. Major Corvette parts specialist (also covers classic VW).",
+            "fr": "Basé dans l'Illinois. Spécialiste majeur des pièces Corvette (couvre aussi le VW classique).",
+            "de": "Sitz in Illinois. Bedeutender Corvette-Teilespezialist (deckt auch klassische VW ab)."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Classic Industries",
+          "url": "https://www.classicindustries.com",
+          "searchUrlTemplate": "https://www.classicindustries.com/search?q={query}",
+          "covers": [
+            "camaro",
+            "belair",
+            "chevelle",
+            "nova",
+            "impala",
+            "elcamino"
+          ],
+          "notes": {
+            "en": "California-based. Comprehensive parts catalogue for classic Chevrolets.",
+            "fr": "Basé en Californie. Catalogue complet de pièces pour les Chevrolet classiques.",
+            "de": "Sitz in Kalifornien. Umfassender Teile-Katalog für klassische Chevrolets."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Year One",
+          "url": "https://www.yearone.com",
+          "searchUrlTemplate": "https://www.yearone.com/search?q={query}",
+          "covers": [
+            "camaro",
+            "chevelle",
+            "nova",
+            "elcamino"
+          ],
+          "notes": {
+            "en": "Georgia-based. Muscle-car focused parts and restoration.",
+            "fr": "Basé en Géorgie. Pièces et restauration axées muscle car.",
+            "de": "Sitz in Georgia. Muscle-Car-fokussierte Teile und Restaurierung."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Summit Racing",
+          "url": "https://www.summitracing.com",
+          "searchUrlTemplate": "https://www.summitracing.com/search?searchTerm={query}",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Ohio-based. High-volume performance and restoration parts.",
+            "fr": "Basé dans l'Ohio. Pièces de performance et de restauration en grand volume.",
+            "de": "Sitz in Ohio. Leistungs- und Restaurationsteile in großen Mengen."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Real Steel",
+          "url": "https://www.realsteel.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "UK V8 and American classic car parts specialist.",
+            "fr": "Spécialiste britannique des pièces V8 et classiques américaines.",
+            "de": "Britischer Spezialist für V8- und amerikanische Klassiker-Teile."
+          }
+        },
+        {
+          "country": "any",
+          "name": "RockAuto",
+          "url": "https://www.rockauto.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-based online parts retailer with vast classic Chevrolet coverage. Ships internationally.",
+            "fr": "Détaillant de pièces en ligne basé aux États-Unis, vaste couverture pour les Chevrolet classiques. Expédition internationale.",
+            "de": "Online-Teilehändler mit Sitz in den USA, große Abdeckung klassischer Chevrolets. Versendet international."
+          }
+        }
+      ],
+      "garages": [
+        {
+          "country": "us",
+          "name": "Eckler's",
+          "address": "Titusville, Florida, USA",
+          "lat": 28.612,
+          "lng": -80.807,
+          "url": "https://www.ecklers.com",
+          "covers": [
+            "corvette",
+            "camaro",
+            "belair",
+            "chevelle",
+            "nova",
+            "impala",
+            "elcamino"
+          ],
+          "notes": {
+            "en": "HQ with parts and service for classic Chevys.",
+            "fr": "Siège avec pièces et service pour les Chevy classiques.",
+            "de": "Hauptsitz mit Teilen und Service für klassische Chevys."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Mid America Motorworks",
+          "address": "Effingham, Illinois, USA",
+          "lat": 39.124,
+          "lng": -88.543,
+          "url": "https://www.mamotorworks.com",
+          "covers": [
+            "corvette"
+          ],
+          "notes": {
+            "en": "Corvette parts and service hub.",
+            "fr": "Pôle de pièces et services Corvette.",
+            "de": "Zentrum für Corvette-Teile und -Service."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Classic Industries",
+          "address": "Huntington Beach, California, USA",
+          "lat": 33.66,
+          "lng": -117.999,
+          "url": "https://www.classicindustries.com",
+          "covers": [
+            "camaro",
+            "belair",
+            "chevelle",
+            "nova",
+            "impala",
+            "elcamino"
+          ],
+          "notes": {
+            "en": "California HQ with showroom, parts, and technical support.",
+            "fr": "Siège californien avec showroom, pièces et support technique.",
+            "de": "Hauptsitz in Kalifornien mit Showroom, Teilen und technischem Support."
+          }
+        }
+      ],
+      "articles": [
+        {
+          "type": "article",
+          "source": "Hagerty Media",
+          "title": "Classic Chevrolet how-to library",
+          "url": "https://www.hagerty.com/media/category/how-to/",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Hagerty's how-to library includes numerous classic Chevy walk-throughs.",
+            "fr": "La bibliothèque pratique de Hagerty inclut de nombreux tutoriels sur les Chevy classiques.",
+            "de": "Hagertys Anleitungsbibliothek umfasst zahlreiche Schritt-für-Schritt-Anleitungen zu klassischen Chevys."
+          }
+        },
+        {
+          "type": "video",
+          "source": "MotorTrend (YouTube)",
+          "title": "Classic and muscle car features",
+          "url": "https://www.youtube.com/@motortrend",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Long-running coverage of Chevy classics including Camaro, Corvette and Chevelle restorations.",
+            "fr": "Couverture de longue date des Chevy classiques, dont les restaurations de Camaro, Corvette et Chevelle.",
+            "de": "Langjährige Berichterstattung über Chevy-Klassiker einschließlich Camaro-, Corvette- und Chevelle-Restaurierungen."
+          }
+        }
+      ],
+      "origin": "american"
+    },
+    {
+      "id": "ford",
+      "name": "Ford",
+      "models": [
+        {
+          "id": "mustang",
+          "name": "Mustang (1st gen)",
+          "years": "1964-1973"
+        },
+        {
+          "id": "thunderbird",
+          "name": "Thunderbird",
+          "years": "1955-1976"
+        },
+        {
+          "id": "galaxie",
+          "name": "Galaxie",
+          "years": "1959-1974"
+        },
+        {
+          "id": "bronco",
+          "name": "Bronco (1st–5th gen)",
+          "years": "1966-1996"
+        },
+        {
+          "id": "f100",
+          "name": "F-100 / F-Series",
+          "years": "1948-1979"
+        },
+        {
+          "id": "torino",
+          "name": "Torino",
+          "years": "1968-1976"
+        },
+        {
+          "id": "crownvic",
+          "name": "Crown Victoria",
+          "years": "1992-2011"
+        }
+      ],
+      "clubs": [
+        {
+          "country": "us",
+          "name": "Mustang Club of America (MCA)",
+          "url": "https://www.mustang.org",
+          "covers": [
+            "mustang"
+          ],
+          "notes": {
+            "en": "The principal US club for Mustang owners. Regional chapters, national show, magazine 'Mustang Times'.",
+            "fr": "Le club américain principal pour les propriétaires Mustang. Sections régionales, salon national, magazine « Mustang Times ».",
+            "de": "Der US-Hauptclub für Mustang-Besitzer. Regionale Sektionen, nationale Show, Magazin „Mustang Times\"."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Vintage Thunderbird Club of America",
+          "url": "https://www.vintagethunderbirdclub.net",
+          "covers": [
+            "thunderbird"
+          ],
+          "notes": {
+            "en": "US club dedicated to Thunderbird owners — concours circuit and registries.",
+            "fr": "Club américain dédié aux propriétaires de Thunderbird — circuit Concours et registres.",
+            "de": "US-Club speziell für Thunderbird-Besitzer — Concours-Veranstaltungen und Register."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Galaxie Club of America",
+          "url": "https://www.galaxieclub.com",
+          "covers": [
+            "galaxie"
+          ],
+          "notes": {
+            "en": "US club for Ford Galaxie owners.",
+            "fr": "Club américain pour les propriétaires de Ford Galaxie.",
+            "de": "US-Club für Ford-Galaxie-Besitzer."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Early Ford V8 Club of America",
+          "url": "https://www.earlyfordv8.org",
+          "covers": [
+            "thunderbird",
+            "galaxie"
+          ],
+          "notes": {
+            "en": "US club covering early flathead-V8 Fords through 1953, with continuing relevance for 50s Thunderbirds and Galaxies.",
+            "fr": "Club américain couvrant les Ford à V8 flathead jusqu'en 1953, avec une pertinence pour les Thunderbirds et Galaxies des années 50.",
+            "de": "US-Club für frühe Flathead-V8-Fords bis 1953, weiterhin relevant für 50er-Jahre-Thunderbirds und -Galaxies."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Crown Victoria Association",
+          "url": "https://www.crownvictoria.org",
+          "covers": [
+            "crownvic"
+          ],
+          "notes": {
+            "en": "US club for Crown Victoria owners — Panther-platform community.",
+            "fr": "Club américain pour les propriétaires de Crown Victoria — communauté de la plateforme Panther.",
+            "de": "US-Club für Crown-Victoria-Besitzer — Community zur Panther-Plattform."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Bronco Driver Magazine Community",
+          "url": "https://www.broncodriver.com",
+          "covers": [
+            "bronco"
+          ],
+          "notes": {
+            "en": "Magazine and online community for classic Bronco owners.",
+            "fr": "Magazine et communauté en ligne pour les propriétaires de Bronco classiques.",
+            "de": "Magazin und Online-Community für klassische Bronco-Besitzer."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Ford Mustang Owners Club Great Britain",
+          "url": "https://www.fmocgb.com",
+          "covers": [
+            "mustang"
+          ],
+          "notes": {
+            "en": "UK Mustang Owners Club. Events calendar and regional sections.",
+            "fr": "UK Mustang Owners Club. Calendrier d'événements et sections régionales.",
+            "de": "UK Mustang Owners Club. Veranstaltungskalender und regionale Sektionen."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "American Auto Club Great Britain",
+          "url": "https://www.aacgb.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "UK club for owners of American classics — covers Ford, Chevrolet, Dodge, etc.",
+            "fr": "Club britannique pour les propriétaires de classiques américaines — couvre Ford, Chevrolet, Dodge, etc.",
+            "de": "Britischer Club für Besitzer amerikanischer Klassiker — deckt Ford, Chevrolet, Dodge usw. ab."
+          }
+        },
+        {
+          "country": "fr",
+          "name": "Mustang Club de France",
+          "url": "https://www.mustangclubdefrance.com",
+          "covers": [
+            "mustang"
+          ],
+          "notes": {
+            "en": "French Mustang community — meets and shows.",
+            "fr": "Communauté Mustang en France — rencontres et salons.",
+            "de": "Französische Mustang-Community — Treffen und Shows."
+          }
+        },
+        {
+          "country": "de",
+          "name": "US Car Club Deutschland",
+          "url": "https://www.us-car-club.de",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "German enthusiast community for American classic cars including Ford.",
+            "fr": "Communauté allemande de passionnés pour les classiques américaines, dont Ford.",
+            "de": "Deutsche Enthusiasten-Community für amerikanische Klassiker einschließlich Ford."
+          }
+        }
+      ],
+      "suppliers": [
+        {
+          "country": "us",
+          "name": "Mustangs Unlimited",
+          "url": "https://www.mustangsunlimited.com",
+          "searchUrlTemplate": "https://www.mustangsunlimited.com/search?q={query}",
+          "covers": [
+            "mustang"
+          ],
+          "notes": {
+            "en": "Connecticut-based. Mustang parts specialist.",
+            "fr": "Basé dans le Connecticut. Spécialiste des pièces Mustang.",
+            "de": "Sitz in Connecticut. Mustang-Teilespezialist."
+          }
+        },
+        {
+          "country": "us",
+          "name": "National Parts Depot (NPD)",
+          "url": "https://www.npdlink.com",
+          "covers": [
+            "mustang",
+            "thunderbird",
+            "galaxie",
+            "bronco",
+            "f100",
+            "torino"
+          ],
+          "notes": {
+            "en": "Florida HQ with distribution centers. Vast catalogue across classic Ford.",
+            "fr": "Siège en Floride avec centres de distribution. Vaste catalogue de Ford classiques.",
+            "de": "Hauptsitz in Florida mit Vertriebszentren. Großer Katalog für klassische Ford."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Bronco Graveyard",
+          "url": "https://www.broncograveyard.com",
+          "searchUrlTemplate": "https://www.broncograveyard.com/search?q={query}",
+          "covers": [
+            "bronco"
+          ],
+          "notes": {
+            "en": "Michigan-based. Comprehensive early-Bronco parts.",
+            "fr": "Basé dans le Michigan. Pièces complètes pour Bronco anciens.",
+            "de": "Sitz in Michigan. Umfassende Teile für frühe Broncos."
+          }
+        },
+        {
+          "country": "us",
+          "name": "LMC Truck",
+          "url": "https://www.lmctruck.com",
+          "searchUrlTemplate": "https://www.lmctruck.com/search?q={query}",
+          "covers": [
+            "f100",
+            "bronco"
+          ],
+          "notes": {
+            "en": "Kansas-based. Major US truck parts supplier — F-Series and Bronco.",
+            "fr": "Basé au Kansas. Fournisseur américain majeur de pièces pour pickup — F-Series et Bronco.",
+            "de": "Sitz in Kansas. Großer US-Lieferant für Pickup-Teile — F-Series und Bronco."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Year One",
+          "url": "https://www.yearone.com",
+          "searchUrlTemplate": "https://www.yearone.com/search?q={query}",
+          "covers": [
+            "mustang",
+            "torino"
+          ],
+          "notes": {
+            "en": "Georgia-based. Muscle-Ford restoration parts.",
+            "fr": "Basé en Géorgie. Pièces de restauration pour Ford muscle.",
+            "de": "Sitz in Georgia. Restaurationsteile für Muscle-Fords."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Summit Racing",
+          "url": "https://www.summitracing.com",
+          "searchUrlTemplate": "https://www.summitracing.com/search?searchTerm={query}",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Ohio-based. High-volume performance and restoration parts.",
+            "fr": "Basé dans l'Ohio. Pièces de performance et de restauration en grand volume.",
+            "de": "Sitz in Ohio. Leistungs- und Restaurationsteile in großen Mengen."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Real Steel",
+          "url": "https://www.realsteel.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "UK V8 and American classic car parts specialist.",
+            "fr": "Spécialiste britannique des pièces V8 et classiques américaines.",
+            "de": "Britischer Spezialist für V8- und amerikanische Klassiker-Teile."
+          }
+        },
+        {
+          "country": "any",
+          "name": "RockAuto",
+          "url": "https://www.rockauto.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-based online parts retailer with vast classic Ford coverage. Ships internationally.",
+            "fr": "Détaillant de pièces en ligne basé aux États-Unis, vaste couverture pour les Ford classiques. Expédition internationale.",
+            "de": "Online-Teilehändler mit Sitz in den USA, große Abdeckung klassischer Fords. Versendet international."
+          }
+        }
+      ],
+      "garages": [
+        {
+          "country": "us",
+          "name": "Mustangs Unlimited",
+          "address": "Manchester, Connecticut, USA",
+          "lat": 41.776,
+          "lng": -72.522,
+          "url": "https://www.mustangsunlimited.com",
+          "covers": [
+            "mustang"
+          ],
+          "notes": {
+            "en": "Mustang parts and service hub on the East Coast.",
+            "fr": "Pôle de pièces et services Mustang sur la côte est.",
+            "de": "Mustang-Teile- und -Service-Zentrum an der Ostküste."
+          }
+        },
+        {
+          "country": "us",
+          "name": "National Parts Depot",
+          "address": "Ocala, Florida, USA",
+          "lat": 29.187,
+          "lng": -82.13,
+          "url": "https://www.npdlink.com",
+          "covers": [
+            "mustang",
+            "thunderbird",
+            "galaxie",
+            "bronco",
+            "f100",
+            "torino"
+          ],
+          "notes": {
+            "en": "Florida headquarters with showroom and parts pickup.",
+            "fr": "Siège en Floride avec showroom et retrait de pièces.",
+            "de": "Hauptsitz in Florida mit Showroom und Teile-Abholung."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Bronco Graveyard",
+          "address": "Wixom, Michigan, USA",
+          "lat": 42.524,
+          "lng": -83.539,
+          "url": "https://www.broncograveyard.com",
+          "covers": [
+            "bronco"
+          ],
+          "notes": {
+            "en": "Michigan-based Bronco parts specialist with workshop services.",
+            "fr": "Spécialiste des pièces Bronco basé dans le Michigan, avec services d'atelier.",
+            "de": "Bronco-Teilespezialist in Michigan mit Werkstattservice."
+          }
+        }
+      ],
+      "articles": [
+        {
+          "type": "article",
+          "source": "Hagerty Media",
+          "title": "Classic Ford how-to library",
+          "url": "https://www.hagerty.com/media/category/how-to/",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Hagerty's how-to library covers Mustangs, Broncos and other Ford classics.",
+            "fr": "La bibliothèque pratique de Hagerty couvre Mustangs, Broncos et autres Ford classiques.",
+            "de": "Hagertys Anleitungsbibliothek umfasst Mustangs, Broncos und andere Ford-Klassiker."
+          }
+        },
+        {
+          "type": "video",
+          "source": "Mustang Connection (YouTube)",
+          "title": "Classic Mustang restoration and maintenance",
+          "url": "https://www.youtube.com/results?search_query=classic+mustang+restoration",
+          "covers": [
+            "mustang"
+          ],
+          "notes": {
+            "en": "YouTube search hub for Mustang restoration videos — many quality channels covering the topic.",
+            "fr": "Page de recherche YouTube pour les vidéos de restauration Mustang — nombreuses chaînes de qualité sur le sujet.",
+            "de": "YouTube-Suche für Mustang-Restaurierungsvideos — zahlreiche Qualitätskanäle zum Thema."
+          }
+        },
+        {
+          "type": "article",
+          "source": "Bronco Driver Magazine",
+          "title": "Bronco how-to articles",
+          "url": "https://www.broncodriver.com/category/tech/",
+          "covers": [
+            "bronco"
+          ],
+          "notes": {
+            "en": "Magazine's online tech archive for early-Bronco owners.",
+            "fr": "Archives techniques en ligne du magazine pour les propriétaires de Bronco anciens.",
+            "de": "Online-Technikarchiv des Magazins für Besitzer früher Broncos."
+          }
+        }
+      ],
+      "origin": "american"
+    },
+    {
+      "id": "dodge",
+      "name": "Dodge",
+      "models": [
+        {
+          "id": "charger",
+          "name": "Charger (B-body, 1st & 2nd gen)",
+          "years": "1966-1978"
+        },
+        {
+          "id": "challenger",
+          "name": "Challenger (E-body)",
+          "years": "1970-1974"
+        },
+        {
+          "id": "dart",
+          "name": "Dart",
+          "years": "1960-1976"
+        },
+        {
+          "id": "coronet",
+          "name": "Coronet",
+          "years": "1965-1970"
+        },
+        {
+          "id": "superbee",
+          "name": "Super Bee",
+          "years": "1968-1971"
+        }
+      ],
+      "clubs": [
+        {
+          "country": "us",
+          "name": "WPC Club (Walter P. Chrysler Club)",
+          "url": "https://www.chryslerclub.org",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The principal US club for Chrysler products — Dodge, Plymouth, Chrysler, DeSoto, Imperial.",
+            "fr": "Le club américain principal pour les produits Chrysler — Dodge, Plymouth, Chrysler, DeSoto, Imperial.",
+            "de": "Der US-Hauptclub für Chrysler-Produkte — Dodge, Plymouth, Chrysler, DeSoto, Imperial."
+          }
+        },
+        {
+          "country": "us",
+          "name": "National Hemi Owners Association",
+          "url": "https://www.nhoa.com",
+          "covers": [
+            "charger",
+            "challenger",
+            "coronet",
+            "superbee"
+          ],
+          "notes": {
+            "en": "US club for owners of Hemi-equipped Mopars.",
+            "fr": "Club américain pour les propriétaires de Mopar équipés Hemi.",
+            "de": "US-Club für Besitzer von Mopars mit Hemi-Motor."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Dodge Charger Registry",
+          "url": "https://www.dodgechargerregistry.com",
+          "covers": [
+            "charger"
+          ],
+          "notes": {
+            "en": "Online registry and community for B-body Charger owners.",
+            "fr": "Registre en ligne et communauté pour les propriétaires de Charger B-body.",
+            "de": "Online-Register und Community für Charger-B-Body-Besitzer."
+          }
+        },
+        {
+          "country": "us",
+          "name": "E-Body.org",
+          "url": "https://www.e-body.org",
+          "covers": [
+            "challenger"
+          ],
+          "notes": {
+            "en": "Online community for Dodge Challenger and Plymouth Barracuda E-body owners.",
+            "fr": "Communauté en ligne pour les propriétaires de Dodge Challenger et Plymouth Barracuda E-body.",
+            "de": "Online-Community für Besitzer von Dodge Challenger und Plymouth Barracuda E-Body."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "American Auto Club Great Britain",
+          "url": "https://www.aacgb.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "UK club for owners of American classics including Mopar.",
+            "fr": "Club britannique pour les propriétaires de classiques américaines, dont Mopar.",
+            "de": "Britischer Club für Besitzer amerikanischer Klassiker einschließlich Mopar."
+          }
+        },
+        {
+          "country": "de",
+          "name": "US Car Club Deutschland",
+          "url": "https://www.us-car-club.de",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "German enthusiast community for American classic cars including Dodge.",
+            "fr": "Communauté allemande de passionnés pour les classiques américaines, dont Dodge.",
+            "de": "Deutsche Enthusiasten-Community für amerikanische Klassiker einschließlich Dodge."
+          }
+        }
+      ],
+      "suppliers": [
+        {
+          "country": "us",
+          "name": "Year One",
+          "url": "https://www.yearone.com",
+          "searchUrlTemplate": "https://www.yearone.com/search?q={query}",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Georgia-based. Strong on Mopar muscle restoration.",
+            "fr": "Basé en Géorgie. Solide sur la restauration des muscle cars Mopar.",
+            "de": "Sitz in Georgia. Stark bei Mopar-Muscle-Car-Restaurierung."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Classic Industries",
+          "url": "https://www.classicindustries.com",
+          "searchUrlTemplate": "https://www.classicindustries.com/search?q={query}",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "California-based. Mopar Authentic Restoration products.",
+            "fr": "Basé en Californie. Produits Mopar Authentic Restoration.",
+            "de": "Sitz in Kalifornien. Mopar-Authentic-Restoration-Produkte."
+          }
+        },
+        {
+          "country": "us",
+          "name": "National Parts Depot (NPD)",
+          "url": "https://www.npdlink.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Florida HQ with distribution centers. Mopar restoration parts.",
+            "fr": "Siège en Floride avec centres de distribution. Pièces de restauration Mopar.",
+            "de": "Hauptsitz in Florida mit Vertriebszentren. Mopar-Restaurationsteile."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Auto Metal Direct (AMD)",
+          "url": "https://www.autometaldirect.com",
+          "covers": [
+            "charger",
+            "challenger",
+            "coronet",
+            "superbee"
+          ],
+          "notes": {
+            "en": "Georgia-based. OE-quality body panels for Mopar B-body and E-body.",
+            "fr": "Basé en Géorgie. Panneaux de carrosserie de qualité OE pour Mopar B-body et E-body.",
+            "de": "Sitz in Georgia. Karosseriebleche in OE-Qualität für Mopar B-Body und E-Body."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Summit Racing",
+          "url": "https://www.summitracing.com",
+          "searchUrlTemplate": "https://www.summitracing.com/search?searchTerm={query}",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Ohio-based. Performance and restoration parts.",
+            "fr": "Basé dans l'Ohio. Pièces de performance et de restauration.",
+            "de": "Sitz in Ohio. Leistungs- und Restaurationsteile."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Real Steel",
+          "url": "https://www.realsteel.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "UK V8 and American classic car parts specialist.",
+            "fr": "Spécialiste britannique des pièces V8 et classiques américaines.",
+            "de": "Britischer Spezialist für V8- und amerikanische Klassiker-Teile."
+          }
+        },
+        {
+          "country": "any",
+          "name": "RockAuto",
+          "url": "https://www.rockauto.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-based online parts retailer with vast classic Mopar coverage. Ships internationally.",
+            "fr": "Détaillant de pièces en ligne basé aux États-Unis, vaste couverture pour les Mopar classiques. Expédition internationale.",
+            "de": "Online-Teilehändler mit Sitz in den USA, große Abdeckung klassischer Mopars. Versendet international."
+          }
+        }
+      ],
+      "garages": [
+        {
+          "country": "us",
+          "name": "Year One",
+          "address": "Braselton, Georgia, USA",
+          "lat": 34.107,
+          "lng": -83.766,
+          "url": "https://www.yearone.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Georgia HQ with parts, restoration services and showroom.",
+            "fr": "Siège en Géorgie avec pièces, services de restauration et showroom.",
+            "de": "Hauptsitz in Georgia mit Teilen, Restaurierungsservice und Showroom."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Auto Metal Direct",
+          "address": "Buford, Georgia, USA",
+          "lat": 34.121,
+          "lng": -84.0,
+          "url": "https://www.autometaldirect.com",
+          "covers": [
+            "charger",
+            "challenger",
+            "coronet",
+            "superbee"
+          ],
+          "notes": {
+            "en": "Georgia HQ with body-panel manufacturing and warehouse.",
+            "fr": "Siège en Géorgie avec fabrication de panneaux de carrosserie et entrepôt.",
+            "de": "Hauptsitz in Georgia mit Karosserieblech-Fertigung und Lager."
+          }
+        }
+      ],
+      "articles": [
+        {
+          "type": "article",
+          "source": "Hagerty Media",
+          "title": "Classic Mopar how-to library",
+          "url": "https://www.hagerty.com/media/category/how-to/",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Hagerty's how-to library includes Mopar muscle car restoration walk-throughs.",
+            "fr": "La bibliothèque pratique de Hagerty inclut des tutoriels de restauration de muscle cars Mopar.",
+            "de": "Hagertys Anleitungsbibliothek enthält Schritt-für-Schritt-Restaurierungen für Mopar-Muscle-Cars."
+          }
+        },
+        {
+          "type": "video",
+          "source": "Roadkill / MotorTrend (YouTube)",
+          "title": "Mopar muscle car features",
+          "url": "https://www.youtube.com/@motortrend",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Long-running coverage of Mopar classics including Charger, Challenger and Super Bee builds.",
+            "fr": "Couverture de longue date des Mopar classiques, dont les Charger, Challenger et Super Bee.",
+            "de": "Langjährige Berichterstattung über Mopar-Klassiker einschließlich Charger-, Challenger- und Super-Bee-Aufbauten."
+          }
+        }
+      ],
+      "origin": "american"
+    },
+    {
+      "id": "plymouth",
+      "name": "Plymouth",
+      "models": [
+        {
+          "id": "barracuda",
+          "name": "Barracuda / 'Cuda",
+          "years": "1964-1974"
+        },
+        {
+          "id": "roadrunner",
+          "name": "Road Runner",
+          "years": "1968-1980"
+        },
+        {
+          "id": "gtx",
+          "name": "GTX",
+          "years": "1967-1971"
+        },
+        {
+          "id": "duster",
+          "name": "Duster",
+          "years": "1970-1976"
+        },
+        {
+          "id": "fury",
+          "name": "Fury",
+          "years": "1956-1978"
+        }
+      ],
+      "clubs": [
+        {
+          "country": "us",
+          "name": "Plymouth Owners Club",
+          "url": "https://www.plymouthownersclub.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US club for Plymouth owners across all eras. Magazine and national meet.",
+            "fr": "Club américain pour les propriétaires de Plymouth de toutes les époques. Magazine et rencontre nationale.",
+            "de": "US-Club für Plymouth-Besitzer aller Epochen. Magazin und nationales Treffen."
+          }
+        },
+        {
+          "country": "us",
+          "name": "WPC Club (Walter P. Chrysler Club)",
+          "url": "https://www.chryslerclub.org",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "The principal US club for Chrysler products — covers Plymouth alongside Dodge and Chrysler.",
+            "fr": "Le club américain principal pour les produits Chrysler — couvre Plymouth aux côtés de Dodge et Chrysler.",
+            "de": "Der US-Hauptclub für Chrysler-Produkte — deckt Plymouth zusammen mit Dodge und Chrysler ab."
+          }
+        },
+        {
+          "country": "us",
+          "name": "E-Body.org",
+          "url": "https://www.e-body.org",
+          "covers": [
+            "barracuda"
+          ],
+          "notes": {
+            "en": "Online community for Plymouth Barracuda and Dodge Challenger E-body owners.",
+            "fr": "Communauté en ligne pour les propriétaires de Plymouth Barracuda et Dodge Challenger E-body.",
+            "de": "Online-Community für Besitzer von Plymouth Barracuda und Dodge Challenger E-Body."
+          }
+        },
+        {
+          "country": "us",
+          "name": "National Hemi Owners Association",
+          "url": "https://www.nhoa.com",
+          "covers": [
+            "barracuda",
+            "roadrunner",
+            "gtx"
+          ],
+          "notes": {
+            "en": "US club for owners of Hemi-equipped Mopars.",
+            "fr": "Club américain pour les propriétaires de Mopar équipés Hemi.",
+            "de": "US-Club für Besitzer von Mopars mit Hemi-Motor."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "American Auto Club Great Britain",
+          "url": "https://www.aacgb.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "UK club for owners of American classics including Mopar.",
+            "fr": "Club britannique pour les propriétaires de classiques américaines, dont Mopar.",
+            "de": "Britischer Club für Besitzer amerikanischer Klassiker einschließlich Mopar."
+          }
+        },
+        {
+          "country": "de",
+          "name": "US Car Club Deutschland",
+          "url": "https://www.us-car-club.de",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "German enthusiast community for American classic cars.",
+            "fr": "Communauté allemande de passionnés pour les classiques américaines.",
+            "de": "Deutsche Enthusiasten-Community für amerikanische Klassiker."
+          }
+        }
+      ],
+      "suppliers": [
+        {
+          "country": "us",
+          "name": "Year One",
+          "url": "https://www.yearone.com",
+          "searchUrlTemplate": "https://www.yearone.com/search?q={query}",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Georgia-based. Mopar muscle restoration parts.",
+            "fr": "Basé en Géorgie. Pièces de restauration pour muscle cars Mopar.",
+            "de": "Sitz in Georgia. Mopar-Muscle-Car-Restaurationsteile."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Classic Industries",
+          "url": "https://www.classicindustries.com",
+          "searchUrlTemplate": "https://www.classicindustries.com/search?q={query}",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "California-based. Plymouth parts in their Mopar Authentic line.",
+            "fr": "Basé en Californie. Pièces Plymouth dans leur gamme Mopar Authentic.",
+            "de": "Sitz in Kalifornien. Plymouth-Teile in der Mopar-Authentic-Linie."
+          }
+        },
+        {
+          "country": "us",
+          "name": "National Parts Depot (NPD)",
+          "url": "https://www.npdlink.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Florida HQ with distribution centers. Mopar restoration parts.",
+            "fr": "Siège en Floride avec centres de distribution. Pièces de restauration Mopar.",
+            "de": "Hauptsitz in Florida mit Vertriebszentren. Mopar-Restaurationsteile."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Auto Metal Direct (AMD)",
+          "url": "https://www.autometaldirect.com",
+          "covers": [
+            "barracuda",
+            "roadrunner",
+            "gtx"
+          ],
+          "notes": {
+            "en": "Georgia-based. OE-quality body panels for Mopar B-body and E-body.",
+            "fr": "Basé en Géorgie. Panneaux de carrosserie de qualité OE pour Mopar B-body et E-body.",
+            "de": "Sitz in Georgia. Karosseriebleche in OE-Qualität für Mopar B-Body und E-Body."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Summit Racing",
+          "url": "https://www.summitracing.com",
+          "searchUrlTemplate": "https://www.summitracing.com/search?searchTerm={query}",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Ohio-based. Performance and restoration parts.",
+            "fr": "Basé dans l'Ohio. Pièces de performance et de restauration.",
+            "de": "Sitz in Ohio. Leistungs- und Restaurationsteile."
+          }
+        },
+        {
+          "country": "uk",
+          "name": "Real Steel",
+          "url": "https://www.realsteel.co.uk",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "UK V8 and American classic car parts specialist.",
+            "fr": "Spécialiste britannique des pièces V8 et classiques américaines.",
+            "de": "Britischer Spezialist für V8- und amerikanische Klassiker-Teile."
+          }
+        },
+        {
+          "country": "any",
+          "name": "RockAuto",
+          "url": "https://www.rockauto.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "US-based online parts retailer with vast classic Mopar coverage. Ships internationally.",
+            "fr": "Détaillant de pièces en ligne basé aux États-Unis, vaste couverture pour les Mopar classiques. Expédition internationale.",
+            "de": "Online-Teilehändler mit Sitz in den USA, große Abdeckung klassischer Mopars. Versendet international."
+          }
+        }
+      ],
+      "garages": [
+        {
+          "country": "us",
+          "name": "Year One",
+          "address": "Braselton, Georgia, USA",
+          "lat": 34.107,
+          "lng": -83.766,
+          "url": "https://www.yearone.com",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Georgia HQ with parts, restoration and showroom.",
+            "fr": "Siège en Géorgie avec pièces, restauration et showroom.",
+            "de": "Hauptsitz in Georgia mit Teilen, Restaurierung und Showroom."
+          }
+        },
+        {
+          "country": "us",
+          "name": "Auto Metal Direct",
+          "address": "Buford, Georgia, USA",
+          "lat": 34.121,
+          "lng": -84.0,
+          "url": "https://www.autometaldirect.com",
+          "covers": [
+            "barracuda",
+            "roadrunner",
+            "gtx"
+          ],
+          "notes": {
+            "en": "Georgia HQ with body panel manufacturing.",
+            "fr": "Siège en Géorgie avec fabrication de panneaux de carrosserie.",
+            "de": "Hauptsitz in Georgia mit eigener Karosserieblech-Fertigung."
+          }
+        }
+      ],
+      "articles": [
+        {
+          "type": "article",
+          "source": "Hagerty Media",
+          "title": "Classic Mopar how-to library",
+          "url": "https://www.hagerty.com/media/category/how-to/",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Hagerty's how-to library covers Plymouth muscle car restoration.",
+            "fr": "La bibliothèque pratique de Hagerty couvre la restauration des muscle cars Plymouth.",
+            "de": "Hagertys Anleitungsbibliothek umfasst die Restaurierung von Plymouth-Muscle-Cars."
+          }
+        },
+        {
+          "type": "video",
+          "source": "MotorTrend (YouTube)",
+          "title": "Mopar muscle features",
+          "url": "https://www.youtube.com/@motortrend",
+          "covers": [
+            "all"
+          ],
+          "notes": {
+            "en": "Coverage of Plymouth classics including 'Cuda, Road Runner and GTX builds.",
+            "fr": "Couverture des classiques Plymouth, dont les 'Cuda, Road Runner et GTX.",
+            "de": "Berichterstattung über Plymouth-Klassiker einschließlich 'Cuda-, Road-Runner- und GTX-Aufbauten."
+          }
+        }
+      ],
+      "origin": "american"
+    }
+  ],
+  "marketplaces": [
+    {
+      "country": "uk",
+      "name": "Car & Classic",
+      "urlTemplate": "https://www.carandclassic.com/search?q={query}",
+      "notes": {
+        "en": "UK-focused classic car marketplace. Strong choice for British classics.",
+        "fr": "Marketplace de voitures classiques axé sur le Royaume-Uni. Excellent choix pour les classiques britanniques.",
+        "de": "Auf das Vereinigte Königreich fokussierter Klassiker-Marktplatz. Gute Wahl für britische Klassiker."
+      }
+    },
+    {
+      "country": "uk",
+      "name": "Classic Trader (UK)",
+      "urlTemplate": "https://www.classic-trader.com/uk/cars/search?searchterm={query}",
+      "notes": {
+        "en": "European classic car marketplace with a UK section.",
+        "fr": "Marketplace européen de voitures classiques avec une section britannique.",
+        "de": "Europäischer Klassiker-Marktplatz mit britischer Sektion."
+      }
+    },
+    {
+      "country": "uk",
+      "name": "PistonHeads Classics",
+      "urlTemplate": "https://www.pistonheads.com/classifieds?Category=used-cars&Keywords={query}",
+      "notes": {
+        "en": "UK enthusiast classifieds. Useful for both classics and modern classics.",
+        "fr": "Petites annonces britanniques pour passionnés. Utile pour les classiques et les youngtimers.",
+        "de": "Britische Enthusiasten-Anzeigen. Nützlich für Klassiker und Youngtimer."
+      }
+    },
+    {
+      "country": "uk",
+      "name": "eBay UK",
+      "urlTemplate": "https://www.ebay.co.uk/sch/i.html?_nkw={query}&_sacat=9801",
+      "notes": {
+        "en": "Catch-all secondary market. The vehicles category cuts out most noise.",
+        "fr": "Marché secondaire généraliste. La catégorie véhicules limite le bruit.",
+        "de": "Allgemeiner Sekundärmarkt. Die Fahrzeug-Kategorie filtert das meiste Rauschen heraus."
+      }
+    },
+    {
+      "country": "us",
+      "name": "Hemmings",
+      "urlTemplate": "https://www.hemmings.com/classifieds/dealer-or-private/cars-for-sale?q={query}",
+      "notes": {
+        "en": "The US classic car marketplace of record. Comprehensive listings.",
+        "fr": "Le marketplace de référence pour les voitures classiques aux États-Unis. Annonces très complètes.",
+        "de": "Der wichtigste US-Marktplatz für Klassiker. Umfassende Anzeigen."
+      }
+    },
+    {
+      "country": "us",
+      "name": "Bring a Trailer",
+      "urlTemplate": "https://bringatrailer.com/?s={query}",
+      "notes": {
+        "en": "Curated online auction platform — strong on enthusiast classics.",
+        "fr": "Plateforme d'enchères en ligne sélective — forte sur les classiques de passionnés.",
+        "de": "Kuratierte Online-Auktionsplattform — stark bei Enthusiasten-Klassikern."
+      }
+    },
+    {
+      "country": "us",
+      "name": "ClassicCars.com",
+      "urlTemplate": "https://classiccars.com/listings/find?keywords={query}",
+      "notes": {
+        "en": "Large US classic car marketplace with broad coverage.",
+        "fr": "Grand marketplace américain de voitures classiques, avec une couverture large.",
+        "de": "Großer US-Klassiker-Marktplatz mit breiter Abdeckung."
+      }
+    },
+    {
+      "country": "us",
+      "name": "eBay Motors (US)",
+      "urlTemplate": "https://www.ebay.com/sch/Cars-Trucks/6001/i.html?_nkw={query}",
+      "notes": {
+        "en": "US eBay vehicles category. Useful for parts as well as cars.",
+        "fr": "Catégorie véhicules d'eBay US. Utile pour les pièces autant que pour les voitures.",
+        "de": "US-eBay-Fahrzeugkategorie. Sowohl für Teile als auch für Fahrzeuge nützlich."
+      }
+    },
+    {
+      "country": "fr",
+      "name": "Leboncoin",
+      "urlTemplate": "https://www.leboncoin.fr/recherche?category=2&text={query}",
+      "notes": {
+        "en": "France's largest general classifieds platform. Vast vehicles section.",
+        "fr": "La plus grande plateforme française de petites annonces. Vaste section véhicules.",
+        "de": "Frankreichs größte Kleinanzeigen-Plattform. Riesige Fahrzeugsektion."
+      }
+    },
+    {
+      "country": "fr",
+      "name": "La Centrale",
+      "urlTemplate": "https://www.lacentrale.fr/listing?keywords={query}",
+      "notes": {
+        "en": "Major French car marketplace. Strong for classic and modern.",
+        "fr": "Marketplace automobile français majeur. Solide pour le classique comme pour le moderne.",
+        "de": "Bedeutender französischer Auto-Marktplatz. Stark bei Klassikern und modernen Fahrzeugen."
+      }
+    },
+    {
+      "country": "fr",
+      "name": "Classic Trader (FR)",
+      "urlTemplate": "https://www.classic-trader.com/fr/voitures/recherche?searchterm={query}",
+      "notes": {
+        "en": "European classic car marketplace, French-language site.",
+        "fr": "Marketplace européen de voitures classiques, site en français.",
+        "de": "Europäischer Klassiker-Marktplatz, französischsprachige Seite."
+      }
+    },
+    {
+      "country": "fr",
+      "name": "AutoScout24 (FR)",
+      "urlTemplate": "https://www.autoscout24.fr/lst?q={query}",
+      "notes": {
+        "en": "Pan-European marketplace, French version. Good filter options.",
+        "fr": "Marketplace paneuropéen, version française. Bons filtres.",
+        "de": "Paneuropäischer Marktplatz, französische Version. Gute Filteroptionen."
+      }
+    },
+    {
+      "country": "de",
+      "name": "mobile.de",
+      "urlTemplate": "https://www.mobile.de/?searchString={query}",
+      "notes": {
+        "en": "Germany's largest car marketplace. Strong filter system.",
+        "fr": "Le plus grand marketplace automobile d'Allemagne. Excellents filtres.",
+        "de": "Deutschlands größter Auto-Marktplatz. Starkes Filtersystem."
+      }
+    },
+    {
+      "country": "de",
+      "name": "AutoScout24",
+      "urlTemplate": "https://www.autoscout24.de/lst?q={query}",
+      "notes": {
+        "en": "Pan-European marketplace, German base. Comprehensive listings.",
+        "fr": "Marketplace paneuropéen, basé en Allemagne. Annonces très complètes.",
+        "de": "Paneuropäischer Marktplatz mit deutscher Basis. Umfassende Anzeigen."
+      }
+    },
+    {
+      "country": "de",
+      "name": "Classic Trader (DE)",
+      "urlTemplate": "https://www.classic-trader.com/de/autos/suche?searchterm={query}",
+      "notes": {
+        "en": "German classic car marketplace. Originally founded in Berlin.",
+        "fr": "Marketplace allemand de voitures classiques. Fondé à l'origine à Berlin.",
+        "de": "Deutscher Klassiker-Marktplatz. Ursprünglich in Berlin gegründet."
+      }
+    },
+    {
+      "country": "de",
+      "name": "Kleinanzeigen",
+      "urlTemplate": "https://www.kleinanzeigen.de/s-suchanfrage.html?keywords={query}",
+      "notes": {
+        "en": "Germany's largest general classifieds platform (formerly eBay Kleinanzeigen).",
+        "fr": "La plus grande plateforme allemande de petites annonces (anciennement eBay Kleinanzeigen).",
+        "de": "Deutschlands größte Kleinanzeigen-Plattform (ehemals eBay Kleinanzeigen)."
+      }
+    }
+  ],
+  "umbrellaResources": [
+    {
+      "country": "uk",
+      "name": "Federation of British Historic Vehicle Clubs (FBHVC)",
+      "url": "https://www.fbhvc.co.uk",
+      "notes": {
+        "en": "Umbrella body representing UK historic vehicle clubs. Useful for legislation and general advice.",
+        "fr": "Organisation faîtière représentant les clubs britanniques de véhicules historiques. Utile pour la législation et les conseils généraux.",
+        "de": "Dachverband der britischen Oldtimer-Clubs. Nützlich für Gesetzgebung und allgemeine Beratung."
+      }
+    },
+    {
+      "country": "uk",
+      "name": "Practical Classics magazine",
+      "url": "https://www.practicalclassics.co.uk",
+      "notes": {
+        "en": "Long-running UK monthly with strong how-to content for hobbyist restorers.",
+        "fr": "Magazine mensuel britannique de longue date, avec un fort contenu pratique pour les restaurateurs amateurs.",
+        "de": "Etabliertes britisches Monatsmagazin mit umfangreichen Anleitungen für Hobby-Restauratoren."
+      }
+    },
+    {
+      "country": "uk",
+      "name": "Car & Classic",
+      "url": "https://www.carandclassic.com",
+      "notes": {
+        "en": "UK classic car marketplace. Useful for sense-checking values and spotting parts cars.",
+        "fr": "Marketplace britannique de voitures classiques. Utile pour vérifier les valeurs et repérer les voitures de récupération.",
+        "de": "Britischer Klassiker-Marktplatz. Nützlich für Wertabschätzungen und das Auffinden von Teilespendern."
+      }
+    },
+    {
+      "country": "us",
+      "name": "Historic Vehicle Association (HVA)",
+      "url": "https://www.historicvehicle.org",
+      "notes": {
+        "en": "US umbrella body advocating for historic vehicle preservation. Maintains the National Historic Vehicle Register.",
+        "fr": "Organisation faîtière américaine pour la préservation des véhicules historiques. Tient le National Historic Vehicle Register.",
+        "de": "US-Dachverband zur Erhaltung historischer Fahrzeuge. Pflegt das National Historic Vehicle Register."
+      }
+    },
+    {
+      "country": "us",
+      "name": "Hagerty",
+      "url": "https://www.hagerty.com",
+      "notes": {
+        "en": "US classic car insurer and media platform. Excellent valuation tool and editorial coverage.",
+        "fr": "Assureur américain de voitures classiques et plateforme média. Excellent outil d'estimation et contenu éditorial.",
+        "de": "US-Versicherer und Medienplattform für Klassiker. Hervorragendes Wertermittlungstool und Redaktion."
+      }
+    },
+    {
+      "country": "us",
+      "name": "Antique Automobile Club of America (AACA)",
+      "url": "https://www.aaca.org",
+      "notes": {
+        "en": "Major US club covering all pre-1991 vehicles. Magazine 'Antique Automobile' and large national meets.",
+        "fr": "Grand club américain couvrant tous les véhicules antérieurs à 1991. Magazine « Antique Automobile » et grands rassemblements nationaux.",
+        "de": "Großer US-Club für alle Fahrzeuge vor 1991. Magazin „Antique Automobile\" und große nationale Treffen."
+      }
+    },
+    {
+      "country": "fr",
+      "name": "Fédération Française des Véhicules d'Époque (FFVE)",
+      "url": "https://www.ffve.org",
+      "notes": {
+        "en": "French federation of classic vehicle clubs. Issues the FFVE attestation needed for the 'Carte Grise de Collection'.",
+        "fr": "Fédération française des clubs de véhicules d'époque. Délivre l'attestation FFVE nécessaire à la Carte Grise de Collection.",
+        "de": "Französischer Verband für Oldtimer-Clubs. Stellt die FFVE-Bescheinigung aus, die für den „Carte Grise de Collection\" benötigt wird."
+      }
+    },
+    {
+      "country": "fr",
+      "name": "Gazoline",
+      "url": "https://www.gazoline.net",
+      "notes": {
+        "en": "Long-running French classic car magazine and online community.",
+        "fr": "Magazine français historique de voitures classiques et communauté en ligne.",
+        "de": "Etabliertes französisches Klassiker-Magazin mit Online-Community."
+      }
+    },
+    {
+      "country": "de",
+      "name": "Motor Klassik",
+      "url": "https://www.motor-klassik.de",
+      "notes": {
+        "en": "Germany's flagship classic car magazine. Strong on European classics.",
+        "fr": "Magazine phare des classiques en Allemagne. Excellent sur les classiques européens.",
+        "de": "Deutschlands führendes Klassiker-Magazin. Stark bei europäischen Klassikern."
+      }
+    },
+    {
+      "country": "de",
+      "name": "DEUVET (Bundesverband Oldtimer-Youngtimer)",
+      "url": "https://www.deuvet.de",
+      "notes": {
+        "en": "German federal association of classic vehicle clubs. Advocacy and registration guidance.",
+        "fr": "Association fédérale allemande des clubs de véhicules d'époque. Représentation et conseils d'immatriculation.",
+        "de": "Deutsche Bundesvereinigung der Oldtimer-Clubs. Interessenvertretung und Zulassungsberatung."
+      }
+    },
+    {
+      "country": "de",
+      "name": "ADAC Klassik",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/oldtimer-youngtimer",
+      "notes": {
+        "en": "ADAC's classic vehicle resources — values, advice, and events listings.",
+        "fr": "Ressources de l'ADAC pour les véhicules classiques — cotes, conseils et événements.",
+        "de": "ADAC-Ressourcen für Klassiker — Werte, Ratschläge und Veranstaltungen."
+      }
+    }
+  ],
+  "featuredPicks": [
+    {
+      "country": "uk",
+      "marqueId": "triumph",
+      "modelId": "tr6"
+    },
+    {
+      "country": "us",
+      "marqueId": "chevrolet",
+      "modelId": "corvette"
+    },
+    {
+      "country": "de",
+      "marqueId": "vw",
+      "modelId": "beetle"
+    }
+  ]
+}
