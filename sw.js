@@ -5,7 +5,7 @@
  *   - bump CACHE_NAME when you change static assets to force a fresh cache.
  */
 
-const CACHE_NAME = 'cch-v1';
+const CACHE_NAME = 'cch-v2';
 
 const PRECACHE_URLS = [
   './',

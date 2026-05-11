@@ -812,7 +812,12 @@ function buildGaragePopup(g) {
 }
 
 function renderFooter() {
-  els.disclaimer.textContent = t('disclaimer');
+  els.disclaimer.innerHTML = '';
+  for (const para of t('disclaimer').split('\n\n')) {
+    const p = document.createElement('p');
+    p.textContent = para;
+    els.disclaimer.appendChild(p);
+  }
   els.lastUpdated.textContent = data.lastUpdated || '';
   const country = currentCountry();
   const list = filterByCountry(data.umbrellaResources || [], country);
